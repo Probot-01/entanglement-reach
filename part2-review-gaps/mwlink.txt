@@ -1,0 +1,12 @@
+simulation, no shift (12 settings) K 2 mean rank correlation of Q1 with log error 0.14 range -0.19 to 0.56
+simulation, no shift (12 settings) K 3 mean rank correlation of Q1 with log error -0.01 range -0.28 to 0.34
+simulation, no shift (12 settings) K 6 mean rank correlation of Q1 with log error -0.03 range -0.20 to 0.28
+crop model (2 sizes, centred inside each climate) K 2 mean rank correlation of Q1 with log error -0.01 range -0.12 to 0.10
+crop model (2 sizes, centred inside each climate) K 3 mean rank correlation of Q1 with log error 0.09 range 0.05 to 0.12
+crop model (2 sizes, centred inside each climate) K 6 mean rank correlation of Q1 with log error 0.11 range 0.09 to 0.13
+sap K 2 [ 0.31  0.46 -0.02 -0.21] (20 repeats each)
+sap K 3 [0.48 0.21 0.35 0.01] (20 repeats each)
+sap K 6 [ 0.01 -0.34 -0.06 -0.05] (20 repeats each)
+wheat K 2 [0.35 0.55 0.29 0.06] (20 repeats each)
+wheat K 3 [ 0.26  0.11 -0.02 -0.05] (20 repeats each)
+wheat K 6 [ 0.53  0.2  -0.18  0.13] (20 repeats each)

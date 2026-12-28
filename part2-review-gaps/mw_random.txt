@@ -1,0 +1,9 @@
+          circuit K    Q1    Q2    Q3  sdQ1
+    random angles 1 0.000 0.000 0.000 0.000
+start of training 1 0.000 0.000 0.000 0.000
+    random angles 2 0.381 0.367 0.345 0.056
+start of training 2 0.281 0.279 0.263 0.025
+    random angles 3 0.649 0.608 0.559 0.040
+start of training 3 0.603 0.570 0.526 0.026
+    random angles 6 0.895 0.856 0.795 0.022
+start of training 6 0.806 0.743 0.682 0.021

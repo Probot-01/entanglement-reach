@@ -1,0 +1,17 @@
+import glob,numpy as np,pandas as pd; H='../'; ci=lambda v,B:'%.3f [%.3f, %.3f]'%tuple(np.exp([v.mean(),*np.percentile(v[B].mean(1),[2.5,97.5])]))
+def load(p,key): d=pd.concat(pd.read_csv(f,dtype={'kind':str}) for f in glob.glob(p+'/*.csv')); d=d[d.get('fam','')!='noisy'] if 'fam' in d else d; t=d.groupby(key+['trial']).val.first().reset_index(); assert (t.groupby(key).trial.nunique()==3).all(); return d.merge(t.loc[t.groupby(key).val.idxmin(),key+['trial']],on=key+['trial'])
+k2=['n','kind','f','s']; o=load(H+'part2-exp2/main',k2); w=load('e2',k2); I=['n','f','s','g']; L=lambda d:d.assign(l=np.log(d.mse)).pivot_table(index=I,columns='kind',values='l')
+A,N=L(o),L(w); A['1b']=N['1b']; A['rule']=[A.at[i,str(k)] for i,k in o.drop_duplicates(I).set_index(I).k.loc[A.index].items()]; B=np.random.default_rng(0).integers(0,27,(10000,27)); r=lambda a,b,n=None:ci((lambda x:(x if n is None else x.xs(n,level='n')).groupby('g').mean().values)(A[a]-A[b]),B)
+print('EXPERIMENT 2, 27 groups. Retrained with the faster code / saved error (should be 1):',{k:ci((N[k]-A[k]).groupby('g').mean().values,B) for k in'236'}); print('rule / 1b',r('rule','1b'),{n:r('rule','1b',n) for n in(400,1600)},'| rule / old K=1',r('rule','1')); print('1b / other',{b:r('1b',b) for b in('6','1','2','mix','prod2','none')})
+k1=['fam','k','n','kind','rep']; o,w=load(H+'part2-exp1/main',k1),load('e1',k1); MAIN=['mean 0.5','mean 1.0','mean 1.5','spread 0.5','spread 1.5','spread 2.0','corr 0.3','corr 0.6']; I=['fam','k','n','s','rep']
+L=lambda d:d.assign(l=np.log(d.err),s=d['shift']+' '+d.level.astype(str)).pivot_table(index=I,columns='kind',values='l'); A,N=L(o),L(w); A['1b']=N['1b']; A['match']=[A.at[i,str(i[1])] for i in A.index]; B=np.random.default_rng(0).integers(0,30,(10000,30))
+R=lambda x:ci(x.groupby('rep').mean().values,B); lv=A.index.get_level_values; S=pd.Index(['none 0.0']+MAIN); m=lv('s').isin(S)
+print('\nEXPERIMENT 1, no shift and 8 main shifts. Retrained / saved error:',{k:R((N[k]-A[k])[m]) for k in'236'})
+for k in(1,2,3): z=m&(lv('k')==k); print(f'target order {k}: matched / 1b',R((A['match']-A['1b'])[z]),'| 1b / old K=1',R((A['1b']-A['1'])[z]),'| 1b / K=6',R((A['1b']-A['6'])[z]),*(['| 1b / three-layer K=1',R((A['1b']-A['1L3'])[z])] if k==1 else []))
+c=[]
+for (f,k,n,s),g in A[m].groupby(['fam','k','n','s']):
+    b='1b' if k==1 else 'match'; v=(g[b]-g['6']).values; u=(g['match']-g['1b']).values; q=lambda v:np.percentile(v[B].mean(1),97.5); c.append((k,v.mean()<0,q(v)<0,q(u)<0))
+c=pd.DataFrame(c,columns=['k','lower','clear','match_beats_1b']); print('cells (108): 1b (order 1) or matched K (orders 2, 3) lower than K=6 / clearly lower'); print(c.groupby('k').agg(cells=('lower','size'),lower=('lower','sum'),clearly=('clear','sum'),matched_clearly_beats_1b=('match_beats_1b','sum')).to_string())
+z=A[lv('k')==1]; print('\norder 1, no shift, 1b / K=2 and old K=1 / K=2:'); 
+for (f,n),g in z[z.index.get_level_values('s')=='none 0.0'].groupby(['fam','n']): print(f,n,R(g['1b']-g['2']),'|',R(g['1']-g['2']))
+q=A[m].groupby(['fam','k','n','s']).mean(); q=q.assign(best=q[['1b','2','3','6']].idxmin(axis=1).str[0].astype(int),old=q[['1','2','3','6']].idxmin(axis=1).astype(int)); sh=q.index.get_level_values('s')!='none 0.0'; kk=q.index.get_level_values('k'); print('best range equals target order: with 1b, no shift',int((q.best==kk)[~sh].sum()),'of 12, main shifts',int((q.best==kk)[sh].sum()),'of 96 | with old K=1:',int((q.old==kk)[~sh].sum()),int((q.old==kk)[sh].sum()))

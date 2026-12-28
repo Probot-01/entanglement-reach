@@ -1,0 +1,189 @@
+{
+ "wheat K=2/6 n=main": [
+  0.999,
+  0.981,
+  1.018,
+  0.962,
+  1.039
+ ],
+ "wheat K=2/6 n=400": [
+  1.014,
+  0.992,
+  1.037,
+  0.961,
+  1.077
+ ],
+ "wheat K=2/6 n=1600": [
+  0.984,
+  0.966,
+  1.003,
+  0.948,
+  1.026
+ ],
+ "wheat K=2/6 n=5000": [
+  0.999,
+  0.982,
+  1.018,
+  0.968,
+  1.032
+ ],
+ "sap K=1/6 n=main": [
+  0.917,
+  0.899,
+  0.934,
+  0.88,
+  0.952
+ ],
+ "sap K=1/6 n=400": [
+  0.928,
+  0.903,
+  0.953,
+  0.864,
+  0.993
+ ],
+ "sap K=1/6 n=1600": [
+  0.906,
+  0.883,
+  0.928,
+  0.869,
+  0.94
+ ],
+ "sap K=1/6 n=5000": [
+  0.985,
+  0.96,
+  1.01,
+  0.923,
+  1.056
+ ],
+ "both wheat+sap": [
+  0.957,
+  0.944,
+  0.97,
+  0.931,
+  0.982
+ ],
+ "flux K=2/6 n=main": [
+  0.929,
+  0.907,
+  0.95,
+  0.873,
+  0.983
+ ],
+ "flux K=2/6 n=400": [
+  0.951,
+  0.927,
+  0.974,
+  0.861,
+  1.046
+ ],
+ "flux K=2/6 n=1600": [
+  0.907,
+  0.88,
+  0.933,
+  0.858,
+  0.956
+ ],
+ "fert K=1b/6 n=main": [
+  1.004,
+  0.954,
+  1.05,
+  0.941,
+  1.071
+ ],
+ "fert K=1b/6 n=400": [
+  0.977,
+  0.922,
+  1.021,
+  0.89,
+  1.058
+ ],
+ "fert K=1b/6 n=1600": [
+  1.032,
+  0.977,
+  1.094,
+  0.96,
+  1.123
+ ],
+ "both flux+fert": [
+  0.966,
+  0.939,
+  0.991,
+  0.923,
+  1.007
+ ],
+ "pairs inside blocks wheat K=2": [
+  0.252,
+  0.2
+ ],
+ "pairs inside blocks wheat K=3": [
+  0.485,
+  0.4
+ ],
+ "pair matrix wheat": {
+  "ndvi-fpar": 0.003,
+  "ndvi-temp": 0.0015,
+  "ndvi-water": 0.0036,
+  "ndvi-rain": 0.002,
+  "ndvi-rad": 0.0014,
+  "fpar-temp": 0.0016,
+  "fpar-water": 0.0027,
+  "fpar-rain": 0.0014,
+  "fpar-rad": 0.0012,
+  "temp-water": 0.002,
+  "temp-rain": 0.001,
+  "temp-rad": 0.0017,
+  "water-rain": 0.0014,
+  "water-rad": 0.0012,
+  "rain-rad": 0.0008
+ },
+ "pairs inside blocks sap K=2": [
+  0.306,
+  0.2
+ ],
+ "pairs inside blocks sap K=3": [
+  0.526,
+  0.4
+ ],
+ "pair matrix sap": {
+  "ta-vpd": 0.0037,
+  "ta-light": 0.0032,
+  "ta-wind": 0.0054,
+  "ta-rain30": 0.011,
+  "ta-daylen": 0.0031,
+  "vpd-light": 0.0088,
+  "vpd-wind": 0.0069,
+  "vpd-rain30": 0.0025,
+  "vpd-daylen": 0.0094,
+  "light-wind": 0.0041,
+  "light-rain30": 0.0046,
+  "light-daylen": 0.007,
+  "wind-rain30": 0.0023,
+  "wind-daylen": 0.0045,
+  "rain30-daylen": 0.0134
+ },
+ "pairs inside blocks flux K=2": [
+  0.283,
+  0.2
+ ],
+ "pairs inside blocks flux K=3": [
+  0.471,
+  0.4
+ ],
+ "pair matrix flux": {
+  "light-fapar": 0.0083,
+  "light-temp": 0.0026,
+  "light-vpd": 0.0047,
+  "light-co2": 0.0022,
+  "light-rain30": 0.0018,
+  "fapar-temp": 0.0069,
+  "fapar-vpd": 0.0068,
+  "fapar-co2": 0.0014,
+  "fapar-rain30": 0.0053,
+  "temp-vpd": 0.0052,
+  "temp-co2": 0.001,
+  "temp-rain30": 0.0015,
+  "vpd-co2": 0.0014,
+  "vpd-rain30": 0.0007,
+  "co2-rain30": 0.0009
+ }
+}

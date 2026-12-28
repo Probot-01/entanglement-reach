@@ -1,0 +1,155 @@
+{
+ "saved_utc": "2026-12-25T14:25+00:00",
+ "wheat": {
+  "K": 2,
+  "votes": [
+   6,
+   8,
+   6
+  ],
+  "signal": 0.0026,
+  "qubit_order": [
+   "ndvi",
+   "rain",
+   "water",
+   "fpar",
+   "temp",
+   "rad"
+  ]
+ },
+ "sap": {
+  "K": 1,
+  "votes": [
+   19,
+   1,
+   0
+  ],
+  "signal": 0.2798,
+  "qubit_order": [
+   "vpd",
+   "light",
+   "wind",
+   "ta",
+   "rain30",
+   "daylen"
+  ]
+ },
+ "maize": {
+  "K": 2,
+  "votes": [
+   27,
+   32,
+   1
+  ],
+  "signal": -0.1826,
+  "qubit_order": [
+   "ndre",
+   "nitrogen",
+   "ndvi",
+   "gndvi",
+   "nir",
+   "day"
+  ]
+ },
+ "barley": {
+  "barley:temp=8": {
+   "K": 3,
+   "votes": [
+    6,
+    1,
+    13
+   ]
+  },
+  "barley:temp=12": {
+   "K": 3,
+   "votes": [
+    4,
+    0,
+    16
+   ]
+  },
+  "barley:temp=16": {
+   "K": 3,
+   "votes": [
+    0,
+    0,
+    20
+   ]
+  },
+  "barley:temp=20": {
+   "K": 3,
+   "votes": [
+    3,
+    0,
+    17
+   ]
+  },
+  "barley:temp=24": {
+   "K": 3,
+   "votes": [
+    8,
+    0,
+    12
+   ]
+  },
+  "barley:temp=28": {
+   "K": 3,
+   "votes": [
+    7,
+    0,
+    13
+   ]
+  },
+  "barley:water=-1.5": {
+   "K": 3,
+   "votes": [
+    2,
+    2,
+    16
+   ]
+  },
+  "barley:water=-1.2": {
+   "K": 3,
+   "votes": [
+    3,
+    0,
+    17
+   ]
+  },
+  "barley:water=-0.9": {
+   "K": 3,
+   "votes": [
+    0,
+    0,
+    20
+   ]
+  },
+  "barley:water=-0.6": {
+   "K": 3,
+   "votes": [
+    0,
+    2,
+    18
+   ]
+  },
+  "barley:water=-0.3": {
+   "K": 3,
+   "votes": [
+    2,
+    0,
+    18
+   ]
+  },
+  "barley:water=0.0": {
+   "K": 3,
+   "votes": [
+    0,
+    1,
+    19
+   ]
+  }
+ },
+ "decides": [
+  "sap"
+ ]
+}

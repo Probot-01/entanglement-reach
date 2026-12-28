@@ -1,0 +1,117 @@
+site,file,nfiles,role,env_sw_in,env_ppfd_in,env_vpd,env_rh,env_precip,env_ws,env_ta
+ARG_MAZ,ARG_MAZ,1,"reserved, training",Clearing,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+ARG_TRE,ARG_TRE,1,"reserved, TEST",Clearing,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+AUS_BRI,AUS_BRI_BRI,1,"reserved, TEST",Clearing,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+AUS_CAN,AUS_CAN_ST1_EUC,3,"reserved, training",Clearing,Not provided,Clearing,Not provided,Clearing,Clearing,Clearing
+AUS_CAR,AUS_CAR_THI_00F,8,"reserved, TEST",Clearing,Not provided,Not provided,Clearing,Clearing,Clearing,Clearing
+AUS_ELL,AUS_ELL_HB_HIG,3,opened in pilot (training),Not provided,Clearing,Clearing,Clearing,Clearing,Clearing,Clearing
+AUS_KAR,AUS_KAR,1,"reserved, lacks an input",Not provided,Clearing,Not provided,Not provided,Clearing,Clearing,Clearing
+AUS_MAR,AUS_MAR_HSD_HIG,6,"reserved, TEST",Not provided,Clearing,Clearing,Clearing,Clearing,Clearing,Clearing
+AUS_RIC,AUS_RIC_EUC_ELE,1,"reserved, training",Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+AUS_WOM,AUS_WOM,1,"reserved, TEST",Above canopy,Not provided,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+AUT_PAT,AUT_PAT_FOR,3,opened in pilot (training),Not provided,Not provided,Not provided,Above canopy,Above canopy,Above canopy,Above canopy
+AUT_TSC,AUT_TSC,1,opened in pilot (training),Not provided,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+BRA_CAM,BRA_CAM,1,"reserved, lacks an input",Not provided,Off-site,Clearing,Clearing,Not provided,Not provided,Clearing
+BRA_CAX,BRA_CAX_CON,1,opened in pilot (training),Above canopy,Not provided,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+BRA_SAN,BRA_SAN,1,"reserved, lacks an input",Above canopy,Not provided,Above canopy,Above canopy,Above canopy,Not provided,Above canopy
+CAN_TUR,CAN_TUR_P39_POS,3,"reserved, TEST",Above canopy,Above canopy,Above canopy,Above canopy,Off-site,Above canopy,Above canopy
+CHE_DAV,CHE_DAV_SEE,1,opened in pilot (training),Not provided,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+CHE_LOT,CHE_LOT_NOR,1,"reserved, lacks an input",Not provided,Not provided,Not provided,Within canopy,Not provided,Not provided,Within canopy
+CHE_PFY,CHE_PFY_CON,2,"reserved, lacks an input",Not provided,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+CHN_ARG,CHN_ARG_GWD,2,"reserved, TEST",Clearing,Clearing,Clearing,Clearing,Clearing,Clearing,Clearing
+CHN_HOR,CHN_HOR_AFF,1,opened in pilot (training),Off-site,Not provided,Off-site,Off-site,Off-site,Off-site,Off-site
+CHN_YIN,CHN_YIN_ST1,3,"reserved, training",Clearing,Clearing,Clearing,Clearing,Clearing,Clearing,Clearing
+CHN_YUN,CHN_YUN_YUN,1,"reserved, TEST",Above canopy,Above canopy,Not provided,Above canopy,Above canopy,Above canopy,Above canopy
+COL_MAC,COL_MAC_SAF_RAD,1,opened in pilot (training),Not provided,Above canopy,Within canopy,Within canopy,Not provided,Not provided,Within canopy
+CRI_TAM,CRI_TAM_TOW,1,"reserved, training",Above canopy,Within canopy,Within canopy,Not provided,Clearing,Clearing,Within canopy
+CZE_BIK,CZE_BIK,1,"reserved, TEST",Clearing,Not provided,Not provided,Above canopy,Clearing,Above canopy,Above canopy
+CZE_BIL,CZE_BIL_BIL,1,"reserved, TEST",Clearing,Not provided,Not provided,Clearing,Clearing,Clearing,Clearing
+CZE_KRT,CZE_KRT_KRT,1,"reserved, TEST",Off-site,Not provided,Not provided,Off-site,Off-site,Off-site,Off-site
+CZE_LAN,CZE_LAN,1,"reserved, TEST",Clearing,Not provided,Above canopy,Above canopy,Clearing,Above canopy,Above canopy
+CZE_LIZ,CZE_LIZ_LES,1,"reserved, TEST",Clearing,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+CZE_RAJ,CZE_RAJ_RAJ,1,opened in pilot (training),Off-site,Off-site,Not provided,Off-site,Off-site,Not provided,Off-site
+CZE_SOB,CZE_SOB_SOB,1,"reserved, TEST",Clearing,Not provided,Not provided,Clearing,Clearing,Clearing,Clearing
+CZE_STI,CZE_STI,1,"reserved, TEST",Clearing,Not provided,Above canopy,Above canopy,Clearing,Above canopy,Above canopy
+CZE_UTE,CZE_UTE_BEE,4,"reserved, training",Off-site,Not provided,Not provided,Off-site,Off-site,Off-site,Off-site
+DEU_HIN,DEU_HIN_OAK,2,"reserved, training",Off-site,Not provided,Off-site,Off-site,Off-site,Off-site,Off-site
+DEU_MER,DEU_MER_BEE_NON,6,"reserved, TEST",Clearing,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+DEU_STE,DEU_STE_2P3,2,"reserved, TEST",Off-site,Off-site,Not provided,Off-site,Off-site,Off-site,Off-site
+ESP_ALT,ESP_ALT_ARM,3,"reserved, training",Not provided,Clearing,Not provided,Clearing,Clearing,Clearing,Clearing
+ESP_CAN,ESP_CAN,1,"reserved, TEST",Clearing,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+ESP_GUA,ESP_GUA_VAL,1,"reserved, TEST",Off-site,Not provided,Not provided,Off-site,Off-site,Off-site,Off-site
+ESP_LAH,ESP_LAH_COM,1,"reserved, training",Clearing,Not provided,Not provided,Clearing,Clearing,Clearing,Clearing
+ESP_LAS,ESP_LAS,1,"reserved, TEST",Clearing,Not provided,Within canopy,Clearing,Clearing,Clearing,Clearing
+ESP_MAJ,ESP_MAJ_MAI,2,"reserved, TEST",Above canopy,Above canopy,Above canopy,Above canopy,Clearing,Above canopy,Above canopy
+ESP_MON,ESP_MON_SIE_NAT,1,"reserved, lacks an input",Not provided,Not provided,Not provided,Clearing,clearing,Clearing,Clearing
+ESP_RIN,ESP_RIN,1,"reserved, TEST",Clearing,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+ESP_RON,ESP_RON_PIL,1,"reserved, lacks an input",Not provided,Not provided,Within canopy,Within canopy,Not provided,Not provided,Within canopy
+ESP_SAN,ESP_SAN_A2_45I,4,"reserved, TEST",Not provided,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+ESP_TIL,ESP_TIL_MIX,3,"reserved, TEST",Above canopy,Not provided,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+ESP_VAL,ESP_VAL_BAR,2,"reserved, lacks an input",Not provided,Not provided,Not provided,Above canopy,Clearing,Above canopy,Above canopy
+ESP_YUN,ESP_YUN_C1,4,"reserved, lacks an input",Not provided,Not provided,Within canopy,Within canopy,Not provided,Not provided,Within canopy
+FIN_HYY,FIN_HYY_SME,1,"reserved, lacks an input",Not provided,Above canopy,Not provided,Above canopy,Not provided,Not provided,Above canopy
+FIN_PET,FIN_PET,1,"reserved, TEST",Not provided,Above canopy,Not provided,Above canopy,Above canopy,Above canopy,Above canopy
+FRA_FON,FRA_FON,1,"reserved, TEST",Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+FRA_HES,FRA_HES_HE1_NON,2,"reserved, TEST",Above canopy,Not provided,Above canopy,Not provided,Above canopy,Above canopy,Above canopy
+FRA_PUE,FRA_PUE,1,"reserved, TEST",Above canopy,Above canopy,Not provided,Clearing,Clearing,Clearing,Clearing
+GBR_ABE,GBR_ABE_PLO,1,"reserved, lacks an input",Above canopy,Above canopy,Above canopy,Not provided,Above canopy,Not provided,Above canopy
+GBR_DEV,GBR_DEV_CON,2,"reserved, TEST",Not provided,Above canopy,Not provided,Above canopy,Above canopy,Above canopy,Above canopy
+GBR_GUI,GBR_GUI_ST1,3,"reserved, TEST",Not provided,Clearing,Clearing,Clearing,Clearing,Clearing,Clearing
+GUF_GUY,GUF_GUY_GUY,2,opened in pilot (training),Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+IDN_JAM,IDN_JAM_OIL,2,"reserved, TEST",Off-site,Not provided,Off-site,Off-site,Off-site,Off-site,Off-site
+IDN_PON,IDN_PON_STE,1,"reserved, lacks an input",Not provided,Not provided,Above canopy,Above canopy,Above canopy,Not provided,Above canopy
+ISR_YAT,ISR_YAT_YAT,1,"reserved, TEST",Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+ITA_FEI,ITA_FEI_S17,1,"reserved, TEST",Off-site,Not provided,Within canopy,Within canopy,Off-site,Off-site,Within canopy
+ITA_KAE,ITA_KAE_S20,1,"reserved, training",Off-site,Not provided,Within canopy,Within canopy,Off-site,Off-site,Within canopy
+ITA_MAT,ITA_MAT_S21,1,"reserved, training",Off-site,Not provided,Within canopy,Within canopy,Off-site,Off-site,Within canopy
+ITA_MUN,ITA_MUN,1,"reserved, training",Off-site,Not provided,Within canopy,Within canopy,Off-site,Off-site,Within canopy
+ITA_REN,ITA_REN,1,"reserved, lacks an input",Above canopy,Above canopy,Within canopy,Within canopy,Not provided,Above canopy,Within canopy
+ITA_RUN,ITA_RUN_N20,1,"reserved, TEST",Off-site,Not provided,Within canopy,Within canopy,Off-site,Off-site,Within canopy
+ITA_TOR,ITA_TOR,1,"reserved, TEST",Above canopy,Not provided,Not provided,Above canopy,Above canopy,Above canopy,Above canopy
+JPN_EBE,JPN_EBE_HYB,2,"reserved, lacks an input",Not provided,Not provided,Not provided,Off-site,Off-site,Off-site,Off-site
+MDG_SEM,MDG_SEM_TAL,1,"reserved, lacks an input",Above canopy,Not provided,Not provided,Above canopy,Not provided,Not provided,Above canopy
+MDG_YOU,MDG_YOU_SHO,1,"reserved, lacks an input",Above canopy,Not provided,Not provided,Above canopy,Not provided,Not provided,Above canopy
+MEX_COR,MEX_COR_YP,1,"reserved, training",Above canopy,Not provided,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+MEX_VER,MEX_VER_BSJ,2,"reserved, lacks an input",Not provided,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+NLD_LOO,NLD_LOO,1,"reserved, TEST",Above canopy,Above canopy,Not provided,Above canopy,Above canopy,Above canopy,Above canopy
+NLD_SPE,NLD_SPE_DOU,1,"reserved, training",Above canopy,Above canopy,Above canopy,Above canopy,Clearing,Above canopy,Above canopy
+NZL_HUA,NZL_HUA_HUA,1,"reserved, TEST",Not provided,Off-site,Off-site,Not provided,Off-site,Off-site,Off-site
+PRT_LEZ,PRT_LEZ_ARN,1,"reserved, TEST",Above canopy,Not provided,Above canopy,Not provided,Above canopy,Above canopy,Above canopy
+PRT_MIT,PRT_MIT,1,opened in pilot (training),Above canopy,Not provided,Above canopy,Not provided,Above canopy,Above canopy,Above canopy
+PRT_PIN,PRT_PIN,1,"reserved, lacks an input",Not provided,Clearing,Clearing,Clearing,Not provided,Not provided,Clearing
+RUS_CHE,RUS_CHE_LOW,2,opened in pilot (training),Not provided,Not provided,Not provided,Within canopy,Not provided,Not provided,Within canopy
+RUS_FYO,RUS_FYO,1,"reserved, TEST",Above canopy,Above canopy,Above canopy,Above canopy,Within canopy,Above canopy,Above canopy
+RUS_POG,RUS_POG_VAR,1,"reserved, lacks an input",Not provided,Off-site,Not provided,Off-site,Off-site,Not provided,Off-site
+SEN_SOU,SEN_SOU_IRR,3,opened in pilot (training),Clearing,Not provided,Not provided,Clearing,Clearing,Clearing,Clearing
+SWE_NOR,SWE_NOR_ST1_AF1,8,"reserved, training",Above canopy,Not provided,Not provided,Above canopy,Clearing,Above canopy,Above canopy
+SWE_SKO,SWE_SKO_MIN,1,"reserved, TEST",Above canopy,Not provided,Not provided,Above canopy,Off-site,Above canopy,Above canopy
+SWE_SKY,SWE_SKY_38Y,2,"reserved, training",Off-site,Not provided,Not provided,Off-site,Off-site,Off-site,Off-site
+SWE_SVA,SWE_SVA_MIX_NON,1,"reserved, lacks an input",Above canopy,Above canopy,Above canopy,Above canopy,Clearing,Not provided,Above canopy
+THA_KHU,THA_KHU,1,"reserved, training",Clearing,Clearing,Not provided,Clearing,Clearing,Clearing,Clearing
+USA_CHE,USA_CHE_ASP,2,"reserved, training",Not provided,Above canopy,Within canopy,Within canopy,Above canopy,Above canopy,Within canopy
+USA_DUK,USA_DUK_HAR,1,"reserved, training",Above canopy,Above canopy,Within canopy,Within canopy,Above canopy,Above canopy,Within canopy
+USA_HIL,USA_HIL_HF1_POS,3,"reserved, TEST",Clearing,Clearing,Clearing,Clearing,Clearing,Clearing,Clearing
+USA_HUY,USA_HUY_LIN_NON,1,"reserved, TEST",Off-site,Not provided,Not provided,Off-site,Off-site,Off-site,Off-site
+USA_INM,USA_INM,1,"reserved, TEST",Above canopy,Above canopy,Within canopy,Within canopy,Above canopy,Above canopy,Within canopy
+USA_MOR,USA_MOR_SF,1,"reserved, lacks an input",Not provided,Not provided,Above canopy,Above canopy,Within canopy,Above canopy,Above canopy
+USA_NWH,USA_NWH,1,"reserved, lacks an input",Not provided,Clearing,Within canopy,Within canopy,Not provided,Not provided,Within canopy
+USA_ORN,USA_ORN_ST1_AMB,4,opened in pilot (training),Above canopy,Above canopy,Not provided,Above canopy,Above canopy,Above canopy,Above canopy
+USA_PAR,USA_PAR_FER,1,"reserved, TEST",Not provided,Above canopy,Not provided,Above canopy,Above canopy,Above canopy,Above canopy
+USA_PJS,USA_PJS_P04_AMB,3,"reserved, training",Not provided,Clearing,Clearing,Clearing,Clearing,Clearing,Clearing
+USA_SIL,USA_SIL_OAK_1PR,3,"reserved, lacks an input",Not provided,Above canopy,Above canopy,Above canopy,Above canopy,Not provided,Above canopy
+USA_SMI,USA_SMI_SCB,2,"reserved, lacks an input",Not provided,Not provided,Not provided,Clearing,Clearing,Clearing,Clearing
+USA_SWH,USA_SWH,1,opened in pilot (training),Not provided,Clearing,Within canopy,Within canopy,Not provided,Not provided,Within canopy
+USA_SYL,USA_SYL_HL2,1,opened in pilot (training),Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+USA_TNB,USA_TNB,1,"reserved, TEST",Clearing,Clearing,Not provided,Clearing,Clearing,Clearing,Clearing
+USA_TNO,USA_TNO,1,"reserved, TEST",Clearing,Clearing,Clearing,Clearing,Clearing,Above canopy,Clearing
+USA_TNP,USA_TNP,1,"reserved, training",Clearing,Clearing,Clearing,Clearing,Clearing,Above canopy,Clearing
+USA_TNY,USA_TNY,1,"reserved, training",Clearing,Clearing,Clearing,Clearing,Clearing,Above canopy,Clearing
+USA_UMB,USA_UMB_CON,2,"reserved, TEST",Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy,Above canopy
+USA_WIL,USA_WIL_WC1,2,"reserved, training",Above canopy,Not provided,Above canopy,Not provided,Within canopy,Above canopy,Above canopy
+USA_WVF,USA_WVF,1,"reserved, training",Clearing,Clearing,Clearing,Clearing,Clearing,Clearing,Clearing
+UZB_YAN,UZB_YAN_DIS,1,"reserved, lacks an input",Clearing,Not provided,Clearing,Clearing,Not provided,Not provided,Clearing
+ZAF_FRA,ZAF_FRA_FRA,1,opened in pilot (training),Clearing,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+ZAF_NOO,ZAF_NOO_E3_IRR,1,"reserved, TEST",Clearing,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+ZAF_RAD,ZAF_RAD,1,"reserved, training",Clearing,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+ZAF_SOU,ZAF_SOU_SOU,1,"reserved, TEST",Clearing,Not provided,Clearing,Clearing,Clearing,Clearing,Clearing
+ZAF_WEL,ZAF_WEL_SOR,1,"reserved, TEST",Clearing,Not provided,Not provided,Clearing,Clearing,Clearing,Clearing

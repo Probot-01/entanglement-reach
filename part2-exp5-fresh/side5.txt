@@ -1,0 +1,47 @@
+SAPFLUXNET sites with coordinates 91
+flux over 50 km from every SAPFLUXNET site | sites 149 places 103 {'6': '0.922 [0.896, 0.946]', '1b': '0.936 [0.899, 0.967]'}
+flux within 50 km | sites 30 places 23 {'6': '0.960 [0.913, 1.002]', '1b': '0.951 [0.899, 0.994]'}
+flux crop towers | sites 6 places 6 {'6': '0.995 [0.979, 1.011]', '1b': '0.990 [0.975, 1.006]'}
+flux type ENF | sites 43 places 33 {'6': '0.968 [0.943, 0.991]', '1b': '0.984 [0.965, 1.002]'}
+flux type GRA | sites 37 places 32 {'6': '0.875 [0.829, 0.916]', '1b': '0.854 [0.771, 0.926]'}
+flux type WET | sites 22 places 19 {'6': '0.982 [0.948, 1.018]', '1b': '1.022 [0.994, 1.052]'}
+flux type DBF | sites 15 places 14 {'6': '1.030 [0.999, 1.060]', '1b': '1.016 [1.000, 1.033]'}
+flux type EBF | sites 11 places 9 {'6': '0.839 [0.760, 0.916]', '1b': '0.891 [0.783, 0.986]'}
+flux type OSH | sites 17 places 12 {'6': '0.917 [0.874, 0.966]', '1b': '0.908 [0.816, 1.004]'}
+fertiliser by region, 1b / K=6 {'ESA': '0.966 [0.905, 1.014]', 'WA': '1.079 [1.021, 1.148]'}
+both, whatever the entry check 0.966 [0.939, 0.991]
+
+fertiliser, each unseen place, error relative to K=6
+kind               1b      1      2      3   none  plain
+group                                                   
+Bengou          1.159  1.094  1.087  1.037  1.058  1.097
+Boni-Hounde     1.015  0.996  0.963  0.990  1.065  1.090
+Chitapa         0.944  0.941  1.000  1.001  0.984  0.945
+Choma           0.708  0.799  0.837  0.788  0.977  1.108
+Dareda          0.971  0.975  0.967  1.024  0.944  0.915
+Eldoret         1.018  1.027  1.022  1.061  0.964  0.895
+Huye            1.061  1.039  1.013  1.062  0.922  0.907
+Ilonga          1.025  1.052  1.065  1.038  0.907  1.049
+Kagara          1.227  1.058  1.101  0.988  1.054  1.088
+Kisii           0.963  0.966  0.941  0.898  0.957  1.056
+Kwedizinga      0.902  0.836  0.853  0.890  1.082  0.920
+ML-Cam          0.989  0.985  0.892  0.917  1.074  0.966
+ML-Kebila       0.998  0.934  0.997  0.922  1.029  1.046
+MW-BDF          1.041  1.000  0.965  1.009  0.978  0.935
+Maradi          1.021  0.942  0.991  0.939  0.943  1.041
+Mt Makulu       0.980  0.988  0.996  1.003  0.977  0.982
+Musanze-Burera  1.039  1.036  0.997  1.002  0.981  0.927
+Sark            1.173  0.970  1.079  0.924  1.060  1.014
+Selian          1.071  1.077  1.045  1.058  0.904  0.964
+Uyole           0.901  0.863  0.873  0.977  1.041  0.656
+
+ROBUSTNESS, added after the result
+flux without the 10 places that favour K=2 most: /K6 0.956 [0.941, 0.972] /1b 0.978 [0.964, 0.992]
+median ratio /K6 0.953 /1b 0.983 /old K1 1.001 | lower than 1b in 81 and than old K=1 in 62 of 125
+ratio of plain average squared errors: 2/6 0.922, 2/1b 0.866, 2/old 1 0.962
+repeats (of 20) in which K=2 is lower on average: than 6: 14 1b: 14 old 1: 12
+flux 2 / 6 0.929 [0.877, 0.985] resampling repeats too
+flux 2 / 1b 0.939 [0.881, 0.996] resampling repeats too
+flux 2 / 1 0.980 [0.931, 1.031] resampling repeats too
+fert 1b / 6 1.004 [0.938, 1.071] resampling repeats too
+main test, resampling repeats too: 0.966 [0.924, 1.009]

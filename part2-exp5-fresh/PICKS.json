@@ -1,0 +1,39 @@
+{
+ "saved_utc": "2026-12-28T10:37+00:00",
+ "flux": {
+  "K": 2,
+  "votes_K1_K2_K3": [
+   0,
+   18,
+   2
+  ],
+  "signal": 0.5623963198177784,
+  "passes": true,
+  "qubit_order": [
+   "temp",
+   "vpd",
+   "fapar",
+   "light",
+   "co2",
+   "rain30"
+  ]
+ },
+ "fert": {
+  "K": 1,
+  "votes_K1_K2_K3": [
+   11,
+   9,
+   0
+  ],
+  "signal": 0.2631540978600171,
+  "passes": true,
+  "qubit_order": [
+   "N",
+   "P",
+   "Y0",
+   "N",
+   "P",
+   "K"
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+
+===== unseen places =====  picked: {'fert': '1b', 'flux': '2'}, datasets that decide: ['fert', 'flux']
+MAIN TEST picked K / K=6: 0.966 [0.939, 0.991] -> CONFIRMED
+   fert 1.004 [0.954, 1.052] includes 1 | lower in 9 of 20 places | median 1.017
+   flux 0.929 [0.906, 0.950] below 1 | lower in 86 of 125 places | median 0.953
+picked K against each other model
+   tcn 1b {'flux': '0.939 [0.908, 0.966]'}
+   tcn 1 {'fert': '1.029 [1.001, 1.059]', 'flux': '0.980 [0.958, 1.000]'}
+   tcn 2 {'fert': '1.023 [0.994, 1.049]'}
+   tcn 3 {'fert': '1.031 [0.994, 1.074]', 'flux': '0.952 [0.928, 0.974]'}
+   tcn 6 {'fert': '1.004 [0.954, 1.052]', 'flux': '0.929 [0.906, 0.950]'}
+   tcn mix {'fert': '0.986 [0.943, 1.024]', 'flux': '0.918 [0.897, 0.937]'}
+   tcn tanh {'fert': '0.992 [0.941, 1.030]', 'flux': '0.935 [0.901, 0.966]'}
+   tcn prod {'fert': '1.048 [1.014, 1.087]', 'flux': '0.973 [0.950, 0.994]'}
+   tcn none {'fert': '1.011 [0.957, 1.063]', 'flux': '0.960 [0.923, 0.993]'}
+   tcn plain {'fert': '1.031 [0.963, 1.093]', 'flux': '0.931 [0.898, 0.963]'}
+   linear 1b {'flux': '0.863 [0.811, 0.914]'}
+   linear 1 {'fert': '1.011 [0.995, 1.029]', 'flux': '0.855 [0.803, 0.906]'}
+   linear 2 {'fert': '1.008 [0.927, 1.105]'}
+   linear 3 {'fert': '1.019 [0.955, 1.102]', 'flux': '0.920 [0.896, 0.943]'}
+   linear 6 {'fert': '0.967 [0.887, 1.066]', 'flux': '0.951 [0.928, 0.974]'}
+   linear mix {'fert': '0.977 [0.913, 1.051]', 'flux': '0.892 [0.863, 0.919]'}
+   linear tanh {'fert': '0.981 [0.875, 1.084]', 'flux': '0.965 [0.927, 1.001]'}
+   linear prod {'fert': '0.994 [0.918, 1.068]', 'flux': '1.030 [1.003, 1.054]'}
+   linear none {'fert': '0.911 [0.759, 1.100]', 'flux': '0.836 [0.791, 0.881]'}
+   linear plain {'fert': '1.001 [0.901, 1.098]', 'flux': '0.941 [0.901, 0.979]'}
+by size, against K=6 {('fert', 'tcn', 400): '0.977 [0.924, 1.022]', ('fert', 'tcn', 1600): '1.032 [0.978, 1.094]', ('fert', 'linear', 400): '0.921 [0.830, 1.026]', ('fert', 'linear', 1600): '1.016 [0.927, 1.123]', ('flux', 'tcn', 400): '0.951 [0.927, 0.974]', ('flux', 'tcn', 1600): '0.907 [0.880, 0.933]', ('flux', 'linear', 400): '0.938 [0.911, 0.965]', ('flux', 'linear', 1600): '0.965 [0.938, 0.991]'}
+error as a share of a constant guess (mean over places)
+kind             1     1b      2      3      6    mix   none  plain   prod   tanh
+name net                                                                         
+fert linear  0.870  0.889  0.936  0.923  0.970  0.932  0.855    NaN  0.937  1.007
+     plain     NaN    NaN    NaN    NaN    NaN    NaN    NaN  0.965    NaN    NaN
+     tcn     0.973  0.982  0.971  0.988  1.029  1.009  0.990    NaN  0.965  1.019
+flux linear  0.841  0.845  0.739  0.804  0.753  0.858  0.819    NaN  0.743  0.888
+     plain     NaN    NaN    NaN    NaN    NaN    NaN    NaN  0.884    NaN    NaN
+     tcn     0.850  1.003  0.806  0.960  0.953  0.923  0.945    NaN  0.985  1.112
+
+===== familiar places =====  picked: {'fert': '1b', 'flux': '2'}, datasets that decide: ['fert', 'flux']
+picked K / K=6: 0.979 [0.944, 1.016]
+   fert 0.999 [0.934, 1.071] includes 1 | lower in 12 of 21 places | median 0.978
+   flux 0.960 [0.934, 0.984] below 1 | lower in 35 of 58 places | median 0.977
+picked K against each other model
+   tcn 1b {'flux': '0.988 [0.971, 1.005]'}
+   tcn 1 {'fert': '1.027 [0.993, 1.062]', 'flux': '1.001 [0.987, 1.016]'}
+   tcn 2 {'fert': '1.033 [0.980, 1.091]'}
+   tcn 3 {'fert': '1.008 [0.955, 1.066]', 'flux': '0.993 [0.975, 1.011]'}
+   tcn 6 {'fert': '0.999 [0.934, 1.071]', 'flux': '0.960 [0.934, 0.984]'}
+   tcn mix {'fert': '0.956 [0.904, 1.008]', 'flux': '0.951 [0.928, 0.974]'}
+   tcn tanh {'fert': '0.943 [0.880, 1.004]', 'flux': '0.996 [0.978, 1.015]'}
+   tcn prod {'fert': '0.979 [0.925, 1.035]', 'flux': '1.008 [0.994, 1.023]'}
+   tcn none {'fert': '0.994 [0.945, 1.048]', 'flux': '1.003 [0.979, 1.025]'}
+   tcn plain {'fert': '1.002 [0.933, 1.073]', 'flux': '0.970 [0.929, 1.007]'}
+   linear 1b {'flux': '0.890 [0.829, 0.946]'}
+   linear 1 {'fert': '0.991 [0.974, 1.009]', 'flux': '0.886 [0.826, 0.941]'}
+   linear 2 {'fert': '1.096 [0.996, 1.212]'}
+   linear 3 {'fert': '1.086 [0.978, 1.210]', 'flux': '0.926 [0.881, 0.966]'}
+   linear 6 {'fert': '0.994 [0.879, 1.123]', 'flux': '0.967 [0.939, 0.995]'}
+   linear mix {'fert': '0.968 [0.888, 1.053]', 'flux': '0.924 [0.899, 0.949]'}
+   linear tanh {'fert': '0.996 [0.892, 1.107]', 'flux': '1.044 [1.015, 1.075]'}
+   linear prod {'fert': '0.946 [0.899, 0.999]', 'flux': '1.051 [1.029, 1.075]'}
+   linear none {'fert': '0.706 [0.579, 0.864]', 'flux': '0.792 [0.722, 0.862]'}
+   linear plain {'fert': '1.047 [0.932, 1.169]', 'flux': '1.041 [1.001, 1.082]'}
+by size, against K=6 {('fert', 'tcn', 400): '0.971 [0.895, 1.049]', ('fert', 'tcn', 1600): '1.027 [0.957, 1.106]', ('fert', 'linear', 400): '0.955 [0.852, 1.070]', ('fert', 'linear', 1600): '1.035 [0.888, 1.211]', ('flux', 'tcn', 400): '0.990 [0.963, 1.016]', ('flux', 'tcn', 1600): '0.930 [0.899, 0.962]', ('flux', 'linear', 400): '0.931 [0.896, 0.965]', ('flux', 'linear', 1600): '1.005 [0.976, 1.035]'}
+error as a share of a constant guess (mean over places)
+kind             1     1b      2      3      6    mix   none  plain   prod   tanh
+name net                                                                         
+fert linear  0.676  0.677  0.658  0.679  0.748  0.747  0.895    NaN  0.720  0.753
+     plain     NaN    NaN    NaN    NaN    NaN    NaN    NaN  0.716    NaN    NaN
+     tcn     0.693  0.723  0.698  0.731  0.733  0.766  0.754    NaN  0.765  0.769
+flux linear  0.533  0.529  0.487  0.508  0.489  0.520  0.568    NaN  0.467  0.476
+     plain     NaN    NaN    NaN    NaN    NaN    NaN    NaN  0.479    NaN    NaN
+     tcn     0.469  0.477  0.474  0.474  0.494  0.487  0.471    NaN  0.470  0.476
+
+===== is a middle range useful? =====
+   fert pick is 1: question does not apply
+   flux against K=6 0.929 [0.906, 0.950] | against 1b 0.939 [0.908, 0.966] -> SUPPORTED
+
+===== does the best range move? =====
+   fert best on familiar 2 | best on unseen 2
+   fert best on familiar 2 | best on unseen 3
+     extra error of the familiar choice 0.998 [0.978, 1.015]
+   flux best on familiar 2 | best on unseen 2
+   flux best on familiar 3 | best on unseen 2
+     extra error of the familiar choice 1.033 [1.022, 1.045]
+   both 1.015 [1.004, 1.026]
+
+===== planned side results =====

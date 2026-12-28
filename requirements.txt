@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch
+qiskit
+qiskit-aer
+qiskit-ibm-runtime==0.53.0
+rasterio
+opencv-python
+joblib
+pcse

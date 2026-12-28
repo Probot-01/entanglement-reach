@@ -1,0 +1,23 @@
+smallest pointwise (variance big - variance small), should be >= 0 up to rounding: 0
+too-small models: shifted error below the bound nu^k in 9 of 440 cases
+guarantee applies (matched error < bound): 514 cases; best K is the matched one in 514
+all cases, share where matched K is best:
+k                    1                             2                             3                    
+n                 60   100  200  400  1000 2000 60   100  200  400  1000 2000 100  200  400  1000 2000
+shift                                                                                                 
+correlated .6      1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0
+correlated .9      1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  0.8  1.0  1.0  1.0  1.0
+mean .5            1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0
+mean 1             1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0
+mean 1 spread x.7  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0
+mean 1.5           1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  0.8  1.0  1.0  1.0  1.0
+mean 2             1.0  1.0  1.0  1.0  1.0  1.0  0.8  1.0  1.0  1.0  1.0  1.0  0.2  1.0  1.0  1.0  1.0
+none               1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0
+spread x.5         1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0
+spread x1.5        1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0  1.0
+nu per shift: {'none': np.float64(1.0), 'mean .5': np.float64(0.665), 'mean 1': np.float64(0.393), 'mean 1.5': np.float64(0.214), 'mean 2': np.float64(0.108), 'spread x1.5': np.float64(1.018), 'spread x.5': np.float64(0.366), 'mean 1 spread x.7': np.float64(0.18)}
+variance ratio of tanh(1.5x) at mean shift 1: 0.576
+k=2: bound 0.332; trained too-small circuits: n=30, smallest shifted error 0.992, below bound 0
+     matched circuits: n=30, share with shifted error under the bound 1.00
+k=3: bound 0.191; trained too-small circuits: n=120, smallest shifted error 1.477, below bound 0
+     matched circuits: n=60, share with shifted error under the bound 0.95

@@ -32,7 +32,7 @@ The plans were written while the work was going on and use its working names. "P
 
 ## Repeating the main results
 
-These commands need no dataset and no training, only the errors stored here. Each takes a few minutes at most with Python 3, `numpy`, `pandas` and `matplotlib`; the commands that load a circuit or a training script also need `torch`, `qiskit` or the compiled C files described under Running.
+These commands need no dataset and no training, only the errors stored here. Most take a few minutes at most; `analyse.py` for the six simulated qubits can take over half an hour. They run with Python 3, `numpy`, `pandas` and `matplotlib`; the commands that load a circuit or a training script also need `torch`, `qiskit` or the compiled C files described under Running.
 
 | Result | Folder | Command |
 |---|---|---|
@@ -68,7 +68,7 @@ The datasets are public and are not copied here. Please get them from their sour
 
 ## Running
 
-Python 3 with the packages in `requirements.txt`. Run a script from inside its own folder. Some scripts import a module that lies in another folder, for example `pick3.py`, `train3.py` or `loader.py` from the field tests or `rc.py` from `cybench`; put that folder on `PYTHONPATH`. `size12.py` in `entanglement_and_gate_size` expects the folders `e1` and `e2` from `errors` beside it. `qgate.py` and `qgate2.py` need the C files beside them compiled first: `gcc -O3 -march=native -shared -fPIC gate.c -o gate.so -lm`, and the same for `gate2.c` and `gate2.so`. The scripts use scratch folders such as `/tmp/ds`, `/root/w` and `/root/r1` for downloads and intermediate files, and `/mnt/project-files/gate-pilot` in the time-stamped files; change these paths to suit your machine. The side check on the maize trials also needs the folders `maize`, `weeds` and `part1` and the shared gate code of the companion repository beside these folders.
+Python 3 with the packages in `requirements.txt`. Run a script from inside its own folder. Some scripts import a module that lies in another folder, for example `pick3.py`, `train3.py` or `loader.py` from the field tests or `rc.py` from `cybench`; put that folder on `PYTHONPATH`. `size12.py` in `entanglement_and_gate_size` expects the folders `e1` and `e2` from `errors` beside it. `qgate.py` and `qgate2.py` need the C files beside them compiled first: `gcc -O3 -march=native -shared -fPIC gate.c -o gate.so -lm`, and the same for `gate2.c` and `gate2.so`. Use Linux for this: `gate2.c` did not compile with the Windows compiler we tried, and it is kept unchanged because its hash is in a `LOCK` file. The scripts use scratch folders such as `/tmp/ds`, `/root/w` and `/root/r1` for downloads and intermediate files, and `/mnt/project-files/gate-pilot` in the time-stamped files; change these paths to suit your machine. The side check on the maize trials also needs the folders `maize`, `weeds` and `part1` and the shared gate code of the companion repository beside these folders.
 
 The processor run can be analysed without an IBM account: `python hw2.py analyse hw_result.pkl` in `processor_run`. A new run needs your own key in `IBM_QUANTUM_TOKEN`.
 

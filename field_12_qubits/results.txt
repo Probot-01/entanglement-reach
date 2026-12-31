@@ -1,0 +1,24 @@
+kind           1   12    2
+name net                  
+flux linear  125  125  125
+     tcn     125  125  125
+sap  linear   40   40   40
+     tcn      40   40   40
+flux linear variance explained {'1': 0.524, '12': 0.548, '2': 0.531}
+flux tcn variance explained {'1': 0.523, '12': 0.53, '2': 0.535}
+sap linear variance explained {'1': 0.375, '12': 0.378, '2': 0.372}
+sap tcn variance explained {'1': 0.339, '12': 0.348, '2': 0.354}
+tcn flux chosen 2/12                                       0.993 groups [0.977, 1.009] groups+repeats [0.957, 1.032] one-sided share 0.3463
+tcn flux 1/12                                              1.003 groups [0.988, 1.019] groups+repeats [0.965, 1.041] one-sided share 0.5678
+tcn sap chosen 1/12                                        1.007 groups [0.993, 1.020] groups+repeats [0.983, 1.032] one-sided share 0.6979
+tcn sap 1/12                                               1.007 groups [0.993, 1.020] groups+repeats [0.983, 1.032] one-sided share 0.6979
+tcn flux 2/1                                               0.990 groups [0.980, 0.999] groups+repeats [0.955, 1.028] one-sided share 0.2897
+tcn both chosen/12                                         1.000 groups [0.989, 1.010] groups+repeats [0.978, 1.023] one-sided share 0.4901
+tcn both 1/12                                              1.005 groups [0.995, 1.015] groups+repeats [0.982, 1.027] one-sided share 0.6715
+linear flux chosen 2/12                                    1.025 groups [0.986, 1.066] groups+repeats [0.979, 1.074] one-sided share 0.8536
+linear flux 1/12                                           1.042 groups [1.004, 1.081] groups+repeats [0.996, 1.093] one-sided share 0.9624
+linear sap chosen 1/12                                     1.001 groups [0.979, 1.021] groups+repeats [0.975, 1.025] one-sided share 0.5273
+linear sap 1/12                                            1.001 groups [0.979, 1.021] groups+repeats [0.975, 1.025] one-sided share 0.5273
+linear flux 2/1                                            0.984 groups [0.965, 1.002] groups+repeats [0.957, 1.009] one-sided share 0.1084
+linear both chosen/12                                      1.013 groups [0.991, 1.036] groups+repeats [0.987, 1.040] one-sided share 0.8305
+linear both 1/12                                           1.021 groups [1.000, 1.043] groups+repeats [0.996, 1.049] one-sided share 0.9452

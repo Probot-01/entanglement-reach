@@ -1,0 +1,82 @@
+n                       400       1600
+ds     net    kind                    
+barley linear 3c         NaN   69120.0
+              3z         NaN   69120.0
+              6c         NaN   69120.0
+              6z         NaN   69120.0
+       tcn    3c         NaN   69120.0
+              3z         NaN   69120.0
+              6c         NaN   69120.0
+              6z         NaN   69120.0
+fert   linear 6c     11760.0   11760.0
+              6z     11760.0   11760.0
+       tcn    6c     11760.0   11760.0
+              6z     11760.0   11760.0
+flux   linear 2z    137472.0  137472.0
+              6c    137472.0  137472.0
+              6z    137472.0  137472.0
+       tcn    2z    137472.0  137472.0
+              6c    137472.0  137472.0
+              6z    137472.0  137472.0
+sap    linear 6c     26460.0   26460.0
+              6z     26460.0   26460.0
+       tcn    6c     26460.0   26460.0
+              6z     26460.0   26460.0
+tcn sap ring chosen/full                                   0.917 groups [0.899, 0.934] groups+repeats [0.881, 0.952] one-sided share 0.0000
+tcn sap chain chosen/full                                  0.951 groups [0.930, 0.970] groups+repeats [0.911, 0.989] one-sided share 0.0065
+tcn sap second design chosen/full                          0.960 groups [0.945, 0.975] groups+repeats [0.925, 0.997] one-sided share 0.0173
+tcn sap full chain/ring                                    0.965 groups [0.948, 0.981] groups+repeats [0.932, 0.997] one-sided share 0.0161
+tcn sap full second/ring                                   0.955 groups [0.939, 0.971] groups+repeats [0.922, 0.989] one-sided share 0.0048
+tcn flux ring chosen/full                                  0.929 groups [0.906, 0.950] groups+repeats [0.875, 0.983] one-sided share 0.0047
+tcn flux chain chosen/full                                 0.974 groups [0.957, 0.990] groups+repeats [0.935, 1.016] one-sided share 0.1021
+tcn flux second design chosen/full                         0.961 groups [0.944, 0.977] groups+repeats [0.932, 0.988] one-sided share 0.0020
+tcn flux full chain/ring                                   0.954 groups [0.941, 0.966] groups+repeats [0.915, 0.991] one-sided share 0.0080
+tcn flux full second/ring                                  0.992 groups [0.980, 1.005] groups+repeats [0.949, 1.042] one-sided share 0.3500
+tcn flux chosen second/ring                                1.026 groups [1.011, 1.043] groups+repeats [0.982, 1.074] one-sided share 0.8742
+tcn flux second design chosen/K=1                          1.006 groups [0.992, 1.019] groups+repeats [0.962, 1.048] one-sided share 0.6044
+tcn fert ring chosen/full                                  0.976 groups [0.941, 1.009] groups+repeats [0.925, 1.025] one-sided share 0.1615
+tcn fert chain chosen/full                                 0.984 groups [0.942, 1.023] groups+repeats [0.931, 1.033] one-sided share 0.2724
+tcn fert second design chosen/full                         0.973 groups [0.950, 0.995] groups+repeats [0.937, 1.009] one-sided share 0.0686
+tcn fert full chain/ring                                   0.992 groups [0.974, 1.010] groups+repeats [0.960, 1.025] one-sided share 0.3135
+tcn fert full second/ring                                  1.003 groups [0.972, 1.034] groups+repeats [0.957, 1.050] one-sided share 0.5483
+tcn barley ring chosen/full                                0.875 groups [0.809, 0.947] groups+repeats [0.758, 1.002] one-sided share 0.0272
+tcn barley chain chosen/full                               0.952 groups [0.912, 0.997] groups+repeats [0.884, 1.030] one-sided share 0.0993
+tcn barley second design chosen/full                       1.010 groups [0.949, 1.074] groups+repeats [0.934, 1.096] one-sided share 0.5922
+tcn barley full chain/ring                                 1.057 groups [0.994, 1.119] groups+repeats [0.949, 1.175] one-sided share 0.8521
+tcn barley full second/ring                                1.009 groups [0.907, 1.119] groups+repeats [0.875, 1.152] one-sided share 0.5536
+tcn barley chosen chain/ring                               1.149 groups [1.063, 1.251] groups+repeats [1.029, 1.313] one-sided share 0.9946
+tcn barley chosen second/ring                              1.165 groups [1.064, 1.272] groups+repeats [1.034, 1.310] one-sided share 0.9921
+tcn barley second design chosen/K=1                        1.104 groups [0.996, 1.224] groups+repeats [0.976, 1.253] one-sided share 0.9392
+tcn sap+flux+fert ring chosen/full                         0.940 groups [0.925, 0.955] groups+repeats [0.913, 0.968] one-sided share 0.0000
+tcn sap+flux+fert chain chosen/full                        0.969 groups [0.953, 0.985] groups+repeats [0.945, 0.995] one-sided share 0.0087
+tcn sap+flux+fert second chosen/full                       0.965 groups [0.954, 0.975] groups+repeats [0.945, 0.984] one-sided share 0.0001
+tcn sap+flux+fert full chain/ring                          0.970 groups [0.961, 0.979] groups+repeats [0.950, 0.990] one-sided share 0.0014
+linear sap ring chosen/full                                0.935 groups [0.905, 0.962] groups+repeats [0.890, 0.977] one-sided share 0.0012
+linear sap chain chosen/full                               0.960 groups [0.935, 0.985] groups+repeats [0.927, 0.991] one-sided share 0.0047
+linear sap second design chosen/full                       0.975 groups [0.958, 0.991] groups+repeats [0.951, 0.999] one-sided share 0.0211
+linear sap full chain/ring                                 0.973 groups [0.963, 0.983] groups+repeats [0.944, 1.002] one-sided share 0.0331
+linear sap full second/ring                                0.958 groups [0.939, 0.977] groups+repeats [0.924, 0.992] one-sided share 0.0076
+linear flux ring chosen/full                               0.951 groups [0.928, 0.975] groups+repeats [0.902, 1.006] one-sided share 0.0388
+linear flux chain chosen/full                              0.969 groups [0.948, 0.990] groups+repeats [0.926, 1.016] one-sided share 0.0949
+linear flux second design chosen/full                      0.904 groups [0.875, 0.932] groups+repeats [0.870, 0.938] one-sided share 0.0000
+linear flux full chain/ring                                0.982 groups [0.967, 0.996] groups+repeats [0.939, 1.024] one-sided share 0.1974
+linear flux full second/ring                               1.065 groups [1.032, 1.101] groups+repeats [1.016, 1.118] one-sided share 0.9971
+linear flux chosen second/ring                             1.012 groups [0.996, 1.029] groups+repeats [0.969, 1.055] one-sided share 0.7053
+linear flux second design chosen/K=1                       0.865 groups [0.823, 0.906] groups+repeats [0.813, 0.915] one-sided share 0.0000
+linear fert ring chosen/full                               0.956 groups [0.881, 1.048] groups+repeats [0.875, 1.053] one-sided share 0.1653
+linear fert chain chosen/full                              0.946 groups [0.876, 1.026] groups+repeats [0.870, 1.031] one-sided share 0.0983
+linear fert second design chosen/full                      0.970 groups [0.902, 1.034] groups+repeats [0.899, 1.039] one-sided share 0.2091
+linear fert full chain/ring                                1.011 groups [0.996, 1.028] groups+repeats [0.977, 1.047] one-sided share 0.7415
+linear fert full second/ring                               0.986 groups [0.949, 1.027] groups+repeats [0.938, 1.035] one-sided share 0.2745
+linear barley ring chosen/full                             0.482 groups [0.418, 0.558] groups+repeats [0.397, 0.575] one-sided share 0.0000
+linear barley chain chosen/full                            0.650 groups [0.615, 0.686] groups+repeats [0.596, 0.708] one-sided share 0.0000
+linear barley second design chosen/full                    0.753 groups [0.687, 0.827] groups+repeats [0.674, 0.842] one-sided share 0.0000
+linear barley full chain/ring                              0.963 groups [0.889, 1.044] groups+repeats [0.850, 1.081] one-sided share 0.2724
+linear barley full second/ring                             1.075 groups [0.946, 1.207] groups+repeats [0.916, 1.243] one-sided share 0.8262
+linear barley chosen chain/ring                            1.297 groups [1.198, 1.405] groups+repeats [1.156, 1.476] one-sided share 1.0000
+linear barley chosen second/ring                           1.678 groups [1.527, 1.833] groups+repeats [1.489, 1.908] one-sided share 1.0000
+linear barley second design chosen/K=1                     0.652 groups [0.561, 0.770] groups+repeats [0.552, 0.781] one-sided share 0.0000
+linear sap+flux+fert ring chosen/full                      0.947 groups [0.918, 0.978] groups+repeats [0.911, 0.986] one-sided share 0.0043
+linear sap+flux+fert chain chosen/full                     0.958 groups [0.932, 0.986] groups+repeats [0.926, 0.993] one-sided share 0.0090
+linear sap+flux+fert second chosen/full                    0.949 groups [0.924, 0.972] groups+repeats [0.921, 0.976] one-sided share 0.0002
+linear sap+flux+fert full chain/ring                       0.988 groups [0.980, 0.996] groups+repeats [0.968, 1.009] one-sided share 0.1356

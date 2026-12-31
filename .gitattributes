@@ -1,0 +1,2 @@
+# keep files byte for byte, so that the hashes in the LOCK files also hold on Windows
+* -text

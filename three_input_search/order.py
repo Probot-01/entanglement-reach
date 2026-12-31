@@ -8,7 +8,7 @@ if which=='flux':
     for s,f in zip(D.sitename.astype(str),D.forcing):
         if s in pick:
             f=f.apply(pd.to_numeric,errors='coerce').astype(float); f['rain30']=f.rain.rolling(30,min_periods=10).mean(); f=f[f.gpp_qc>=.8].assign(g=s); f=f.sample(min(len(f),500),random_state=0); L.append(f)
-    d=pd.concat(L); F=['ppfd','fapar','temp','vpd','co2','rain30']; y='gpp'; pd.Series(sorted(pick)).to_csv('../slot/opened_flux_sites.txt',index=False,header=False)
+    d=pd.concat(L); F=['ppfd','fapar','temp','vpd','co2','rain30']; y='gpp'; pd.Series(sorted(pick)).to_csv('../three_input_search/opened_flux_sites.txt',index=False,header=False)
 elif which=='aci': d=pd.read_csv('/tmp/ds/flux/aci.csv',encoding='utf-8-sig'); F=['Pci','Tleaf','Qin']; y='A'; d['g']=d.Species
 elif which=='air': d=pd.read_csv('/tmp/ds/air/a.dat',sep=r'\s+',header=None,names=['freq','angle','chord','speed','thick','dB']); F=['freq','angle','chord','speed','thick']; y='dB'; d['g']=d.angle.astype(str)+'_'+d.chord.astype(str)+'_'+d.speed.astype(str)
 else: d=pd.read_csv('/tmp/ds/flux/marri.csv',low_memory=False); d['Growth']=pd.to_numeric(d['Room#'],errors='coerce'); F=['Ci','Tleaf','PARi','VpdL']; y='Photo'; d['g']=d.PotID.astype(str)

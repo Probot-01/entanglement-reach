@@ -57,7 +57,7 @@ def sapsite(a):
     X=pd.DataFrame(dict(ta=ta,vpd=vpd,light=light,wind=C('ws'),rain30=C('precip').rolling(30,min_periods=10).mean())); X['daylen']=daylen(lat,X.index.dayofyear.values)
     Z=pd.concat({f'{c}{7-l}':X[c].shift(l) for c in X for l in range(8)},axis=1); Z['y']=y.reindex(Z.index); Z['site']=site; return Z.dropna().rename_axis('day').reset_index()
 def sap(which):
-    M=pd.read_csv(H+'part2-exp3/sapfluxnet_sites.csv'); m=M[M.role.str.startswith('training') if which=='train' else M.role=='TEST']; assert which=='train' or OPEN,'unseen sites'
+    M=pd.read_csv(H+'field_test_1/sapfluxnet_sites.csv'); m=M[M.role.str.startswith('training') if which=='train' else M.role=='TEST']; assert which=='train' or OPEN,'unseen sites'
     import zipfile,rc; U="https://zenodo.org/api/records/3971689/files/0.1.5.zip/content"; n=int(urllib.request.urlopen(urllib.request.Request(U,headers={"Range":"bytes=0-0"})).headers["Content-Range"].split("/")[1])
     I={i.filename:(i.header_offset,i.compress_size,i.compress_type) for i in zipfile.ZipFile(io.BufferedReader(rc.R(U,n),1<<20)).infolist()}; J=[(s,f,l,{k:v for k,v in I.items() if f'/{f}_' in k},U) for s,f,l in zip(m.site,m.file,m.lat)]
     with Pool(4) as p: L=p.map(sapsite,J,1)

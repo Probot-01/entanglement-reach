@@ -6,7 +6,7 @@ d=pd.read_csv(sys.argv[1],dtype={'kind':str,'group':str,'sub':str}); d=d[d['wher
 def tab(q,keep=None,net='tcn',reps=None,col='l'):
     e=d[(d['name']==q)&d.net.isin([net,'plain'])]; e=e if keep is None else e[e['sub'].isin(keep)]; e=e if reps is None else e[e.rep.isin(reps)]; return e.pivot_table(index=['group','sub'],columns='kind',values=col).groupby('group').mean()
 r=lambda t,a,b:sh(boot([(t[a]-t[b]).values]))
-I=pd.read_csv('flux_sites.csv').set_index('sitename'); q=pd.read_csv('../part2-exp3/sapfluxnet_sites.csv').dropna(subset=['lat','lon']); near=pd.Series([km(a,b,q.lat.values,q.lon.values).min() for a,b in zip(I.lat,I.lon)],I.index); used=set(d[d['name']=='flux']['sub']); print('SAPFLUXNET sites with coordinates',len(q))
+I=pd.read_csv('flux_sites.csv').set_index('sitename'); q=pd.read_csv('../field_test_1/sapfluxnet_sites.csv').dropna(subset=['lat','lon']); near=pd.Series([km(a,b,q.lat.values,q.lon.values).min() for a,b in zip(I.lat,I.lon)],I.index); used=set(d[d['name']=='flux']['sub']); print('SAPFLUXNET sites with coordinates',len(q))
 for n,s in(('over 50 km from every SAPFLUXNET site',set(near.index[near>50])),('within 50 km',set(near.index[near<=50])),('crop towers',set(I.index[I.igbp_land_use=='CRO'])),*(('type '+c,set(I.index[I.igbp_land_use==c])) for c in('ENF','GRA','WET','DBF','EBF','OSH'))):
     s=s&used; t=tab('flux',s) if s else []; print('flux',n,'| sites',len(s),'places',len(t),{o:r(t,'2',o) for o in('6','1b')} if len(t)>2 else '')
 t=tab('fert'); g=pd.read_csv('fert_places.csv').set_index('place').region; print('fertiliser by region, 1b / K=6',{x:r(t[t.index.map(g)==x],'1b','6') for x in('ESA','WA')}); print('both, whatever the entry check',sh(boot([(tab(x)[K[x]]-tab(x)['6']).values for x in K])))

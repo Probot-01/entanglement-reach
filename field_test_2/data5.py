@@ -1,6 +1,6 @@
 """Fresh test: builds both datasets. usage: data5.py split | train | test     test is refused unless OPEN_UNSEEN=yes and LOCK_weights.txt exists."""
 import sys,os,re,pickle,numpy as np,pandas as pd
-Z='/root/x/za/'; H='../'; HERE=H+'part2-exp5-fresh/'; OUT='/root/w/'
+Z='/root/x/za/'; H='../'; HERE=H+'field_test_2/'; OUT='/root/w/'
 def km(a,b,c,d): a,b,c,d=map(np.radians,(a,b,c,d)); return 12742*np.arcsin(np.sqrt(np.sin((c-a)/2)**2+np.cos(a)*np.cos(c)*np.sin((d-b)/2)**2))
 # ---------- fertiliser trials ----------
 PLACE={'eldoret':'Eldoret','embu':'Embu','kandara':'Kandara','kisii':'Kisii','kitale':'Kitale','machakos':'Machakos','njoro':'Njoro','bdf':'MW-BDF','sls':'MW-SLS','ngoma':'Ngoma','nyagatare':'Nyagatare','musanze':'Musanze-Burera','burera':'Musanze-Burera','bugesera':'Bugesera','huye':'Huye',
@@ -30,8 +30,8 @@ def split_fert(d):     # half of the places of each region, drawn at random; a p
     return set(T)
 # ---------- flux towers ----------
 def flux_roles():
-    i=pd.read_csv(Z+'14808331/info.csv'); o=set((open(H+'slot/opened_flux_sites.txt').read()+open(H+'slot/opened_crop_towers.txt').read()).split()); i['opened']=i.sitename.isin(o); i=i[~i.igbp_land_use.isin(['WAT','SNO'])].reset_index(drop=True); a=i[i.opened]
-    i['near_train_km']=[km(x,y,a.lat.values,a.lon.values).min() for x,y in zip(i.lat,i.lon)]; q=pd.read_csv(H+'part2-exp3/sapfluxnet_sites.csv'); i['near_sapfluxnet_km']=[km(x,y,q.lat.values,q.lon.values).min() for x,y in zip(i.lat,i.lon)]
+    i=pd.read_csv(Z+'14808331/info.csv'); o=set((open(H+'three_input_search/opened_flux_sites.txt').read()+open(H+'three_input_search/opened_crop_towers.txt').read()).split()); i['opened']=i.sitename.isin(o); i=i[~i.igbp_land_use.isin(['WAT','SNO'])].reset_index(drop=True); a=i[i.opened]
+    i['near_train_km']=[km(x,y,a.lat.values,a.lon.values).min() for x,y in zip(i.lat,i.lon)]; q=pd.read_csv(H+'field_test_1/sapfluxnet_sites.csv'); i['near_sapfluxnet_km']=[km(x,y,q.lat.values,q.lon.values).min() for x,y in zip(i.lat,i.lon)]
     i['role']=np.where(i.opened,'train',np.where(i.near_train_km>50,'TEST','left out, near training')); L=np.full(len(i),-1); c=0
     for s in range(len(i)):      # sites within 50 km of each other form one place
         if L[s]>=0: continue

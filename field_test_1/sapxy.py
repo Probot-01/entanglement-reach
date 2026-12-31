@@ -1,5 +1,5 @@
 import re; s=open('sapmd.py').read().split("import struct,zlib")[0]; exec(s); import struct,zlib
-R=rc.R(U,n); M=pd.read_csv('../part2-exp3/sapfluxnet_sites.csv')
+R=rc.R(U,n); M=pd.read_csv('../field_test_1/sapfluxnet_sites.csv')
 def g(f):
     i=I[P+f+'_site_md.csv']; b=R.get(i.header_offset,i.header_offset+i.compress_size+400); a,x=struct.unpack('<HH',b[26:30]); b=b[30+a+x:30+a+x+i.compress_size]; d=pd.read_csv(io.BytesIO(zlib.decompress(b,-15) if i.compress_type==8 else b)); return d.si_lat[0],d.si_long[0],str(d.si_name[0])[:40]
 with ThreadPoolExecutor(6) as p: M[['lat','lon','name']]=list(p.map(g,M.file))

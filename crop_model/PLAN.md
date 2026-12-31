@@ -10,7 +10,7 @@ Follows FROZEN_plan_2026-12-24.md; the claim is unchanged (2026-12-25 08:16 UTC)
 **Rule for K,** per fold and repeat, training data only: ridge on products of up to 1, 2, 3 inputs, 5-fold cross-validation with whole regions kept together; smallest order within one standard error of the best; K = that order.
 **Blocks:** one input order per fold and repeat, used by every gate: the order whose pairs and triples hold most of the pair-interaction strength found by the training-data ridge.
 
-**Models and tuning:** as in ../part2-exp1 (gate + linear layer; K = 1, 2, 3, 6; mixing, tanh network, classical products up to K inputs, no gate, plain network; 3 trials each, 2,000 steps, best validation checkpoint).
+**Models and tuning:** as in ../simulated_targets (gate + linear layer; K = 1, 2, 3, 6; mixing, tanh network, classical products up to K inputs, no gate, plain network; 3 trials each, 2,000 steps, best validation checkpoint).
 
 **Main comparison (one, as frozen).** Gate with the rule's K against K=6. Statistic: log(MSE ratio) in a left-out group, averaged over repeats and both sample sizes; mean over the 27 groups; 95% bootstrap interval resampling groups.
 **Pass:** (a) interval below 0, and (b) no clear loss against the best single K, meaning the interval of rule minus best single K (lowest mean) is not entirely above 0.

@@ -15,11 +15,11 @@ Code, dated plans and results for two papers:
 | `part1-proposal` | 1 | Cotton stress and black-grass tests |
 | `part1-extra` | 1 | Random forests, shot and chip noise, sprayed area (post hoc) |
 | `part1-rebuild` | 1 | Regional maize test rebuilt with separate code |
-| `part2-exp1` | 2 | Simulated targets |
-| `part2-exp2` | 2 | Crop model (WOFOST) |
-| `part2-exp3` | 2 | First field test: wheat, plant water use, barley, maize trials |
-| `part2-exp5-fresh` | 2 | Second field test: carbon uptake and fertilizer trials |
-| `part2-review-gaps` | 2 | Amount of entanglement, gate size, Fourier test (post hoc) |
+| `simulated_targets` | 2 | Simulated targets |
+| `crop_model` | 2 | Crop model (WOFOST) |
+| `field_test_1` | 2 | First field test: wheat, plant water use, barley, maize trials |
+| `field_test_2` | 2 | Second field test: carbon uptake and fertilizer trials |
+| `entanglement_and_gate_size` | 2 | Amount of entanglement, gate size, Fourier test (post hoc) |
 | `slot` | 2 | Search for a dataset that needs three inputs together |
 | `proof` | 2 | Draft of the proofs and numerical checks |
 | `two-papers` | both | Later post hoc checks: folds, seeds, open chains, noise |

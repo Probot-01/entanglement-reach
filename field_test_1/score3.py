@@ -13,7 +13,7 @@ def unseen(name):
     if name[:5]=='maize':
         import run_final as F,run_m as R; H=P.H; s=name[6:]; o=[c for c in F.SOUND if c!=s]; f=pd.read_csv(H+'maize/plots.csv'); key=['loc','exp','range','row']; d=R.load(); y=d[key].merge(f[key].assign(y=F.stress(f,o)),on=key,validate='1:1').y.values; V=['ndvi_d','ndre_d','gndvi_d','nir_d','day']
         X=np.stack([d[[f'{v}{t}' for t in range(1,7)]].values for v in V]+[np.repeat(d.poundsOfNitrogenPerAcre.values[:,None],6,1)],-1).astype(float); k=(d['loc']==s).values&np.isfinite(X).all((1,2)); return X[k],y[k].astype(float),d['loc'].values[k],d['loc'].values[k]
-    import pyreadr; d=list(pyreadr.read_r(P.H+'slot/barley_hordeum.rda').values())[0]; d=d[np.isfinite(d.timeAf.astype(float))]; w,v=name[7:].split('='); d=d[d[w]==float(v)]; g=np.array([name[7:]]*len(d)); return d[['temp','water','timeAf']].values.astype(float)[:,None],d.nCum.astype(float).values/d.nViable.astype(float).values,g,g
+    import pyreadr; d=list(pyreadr.read_r(P.H+'three_input_search/barley_hordeum.rda').values())[0]; d=d[np.isfinite(d.timeAf.astype(float))]; w,v=name[7:].split('='); d=d[d[w]==float(v)]; g=np.array([name[7:]]*len(d)); return d[['temp','water','timeAf']].values.astype(float)[:,None],d.nCum.astype(float).values/d.nViable.astype(float).values,g,g
 def one(a):
     f,final=a; torch.set_num_threads(1); D=torch.load(f,weights_only=False); name,n,net,kind,trial,_,_=D['job']; Z=P.load(name); o=T.order(name,Z['names']); m=T.Net(net,kind,trial,Z['X'].shape[1],T.pickK(name)); m.load_state_dict(D['state']); m.eval(); rows=[]
     S=[('familiar',Z['X'],Z['y'],Z['hold'],Z['hold'])]+([('unseen',*unseen(name))] if final or name[:5] not in('wheat','sap') else [])

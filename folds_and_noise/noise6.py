@@ -49,7 +49,7 @@ def ptm(S, q):   # superoperator in the index (2 ket + bra per qubit) -> real Pa
 if __name__ == "__main__":
     torch.set_num_threads(1)
     if sys.argv[1] == "check":
-        from qiskit_aer import AerSimulator; sys.path.insert(0, H + "part2-exp3"); os.chdir("/root/g"); sys.path.insert(0, "/root/g"); from qgate import Gate
+        from qiskit_aer import AerSimulator; sys.path.insert(0, H + "field_test_1"); os.chdir("/root/g"); sys.path.insert(0, "/root/g"); from qgate import Gate
         sim = AerSimulator(method="density_matrix", noise_model=NM); g = np.random.default_rng(0)
         for K in (1, 2, 3, 6):
             c = Chip(K); u, ph, th = torch.randn(1, 40, 2, 6) * 2, torch.randn(1, 2, 6) * 2, torch.randn(1, 2, 6) * 2; P = torch.cat([torch.cat([u[0, :, l], ph[0, l].expand(40, 6), th[0, l].expand(40, 6)], 1) for l in range(2)], 1); d0 = (c.z(P, 0) - Gate.apply(u, ph, th, K)[0]).abs().max().item(); z = c.z(P, 1); w = 0; t = pickle.load(open(f"/root/w/circ_{K}.pkl", "rb"))
@@ -61,8 +61,8 @@ if __name__ == "__main__":
         sys.exit()
     name, K = sys.argv[2:4]; os.chdir("/root/g"); sys.path.insert(0, "/root/g"); os.environ["OPEN_UNSEEN"] = "yes"
     import pick3 as P3, train3 as T, exp1 as E
-    if name == "flux": import pick5, score5 as SC; run = H + "part2-exp5-fresh/runs/"; T.PK["flux"] = json.load(open(H + "part2-exp5-fresh/PICKS.json"))["flux"]
-    else: import score3 as SC; run = H + "part2-exp3/runs/"
+    if name == "flux": import pick5, score5 as SC; run = H + "field_test_2/runs/"; T.PK["flux"] = json.load(open(H + "field_test_2/PICKS.json"))["flux"]
+    else: import score3 as SC; run = H + "field_test_1/runs/"
     SC.OPEN = True; X, y, g, sub = SC.unseen(name); r = np.random.default_rng(20261228); I = np.sort(np.concatenate([r.permutation(np.where(sub == s)[0])[:DAYS] for s in np.unique(sub)])); X, y, g, sub = X[I], y[I], g[I], sub[I]
     Z = P3.load(name); o = T.order(name, Z["names"]); L = [torch.load(run + T.fname([name, 1600, "tcn", K, t]), weights_only=False) for t in range(3)]; best = np.argmin([d["val"] for d in L], 0); C = Chip(int(K)); rows = []
     ms = []

@@ -1,8 +1,8 @@
 """P2-a and P2-b, second half: unseen-group error of the K each picking method names in each repeat (saved scores, TCN). For K = 1 the smaller unentangled gate of the original runs is used."""
 import json, os, numpy as np, pandas as pd
 H = "../"; W = "/root/w/"
-A = pd.read_csv(H + "part2-exp3/scores_final.csv.gz", dtype={"kind": str, "group": str, "sub": str}); C = pd.read_csv(H + "part2-exp5-fresh/scores_final.csv.gz", dtype={"kind": str, "group": str, "sub": str}); A = pd.concat([A[~A.name.str.startswith("maize")], C]); A = A[(A.net == "tcn") & A.kind.isin(list("1236"))]; A["l"] = np.log(A.mse); rng = np.random.default_rng(0)
-raw = {n: [x for x in json.load(open(H + ("part2-exp5-fresh/pick_raw.json" if n in ("flux", "fert") else f"part2-exp3/prep/pick_{n}.json"))) if x["name"].startswith(n)] for n in ("wheat", "sap", "flux", "fert", "barley")}; F = {n: json.load(open(f"{W}folds_{n}.json")) for n in raw if os.path.exists(f"{W}folds_{n}.json")}
+A = pd.read_csv(H + "field_test_1/scores_final.csv.gz", dtype={"kind": str, "group": str, "sub": str}); C = pd.read_csv(H + "field_test_2/scores_final.csv.gz", dtype={"kind": str, "group": str, "sub": str}); A = pd.concat([A[~A.name.str.startswith("maize")], C]); A = A[(A.net == "tcn") & A.kind.isin(list("1236"))]; A["l"] = np.log(A.mse); rng = np.random.default_rng(0)
+raw = {n: [x for x in json.load(open(H + ("field_test_2/pick_raw.json" if n in ("flux", "fert") else f"field_test_1/prep/pick_{n}.json"))) if x["name"].startswith(n)] for n in ("wheat", "sap", "flux", "fert", "barley")}; F = {n: json.load(open(f"{W}folds_{n}.json")) for n in raw if os.path.exists(f"{W}folds_{n}.json")}
 for n in F: assert all(a["pick"] == b["group"]["pick"] for a, b in zip(sorted(raw[n], key=lambda x: (x["name"], x["s"])), sorted(F[n], key=lambda x: (x["name"], x["s"])))), n
 out = {}
 for n in raw:

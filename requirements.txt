@@ -10,3 +10,5 @@ rasterio
 opencv-python
 joblib
 pcse
+networkx
+pyreadr

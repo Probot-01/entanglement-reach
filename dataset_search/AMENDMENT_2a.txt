@@ -1,0 +1,2 @@
+2026-12-31. The first table of candidate 2 held impossible fluxes in the TRAINING half (daily shares from -26,049 to 86,423), because COSORE keeps raw sensor values.
+Single readings outside -1 to 50 micromol CO2 m-2 s-1 are now dropped in both halves. Changed after seeing only that summary of the training outcome, before any rule was run. The split file is made again by the same code.

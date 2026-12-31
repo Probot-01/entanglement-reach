@@ -1,0 +1,86 @@
+{'input_rule': 2, 'readout_linear': 1, 'readout_tcn': 1}
+T1 input rule K=2 (2) / 6, network                             0.978 places [0.964, 0.990] places+repeats [0.950, 1.005] p 0.0004 / 0.1104 better in 22 of 30
+T2 readout-aware rule K=1 linear, K=1 network / 6              0.983 places [0.971, 0.995] places+repeats [0.965, 1.002] p 0.0072 / 0.0746 better in 20 of 30
+Holm p {'T1': np.float64(0.0008), 'T2': np.float64(0.0072)} | T1 MET | T2 MET
+T3 K2/K1 linear against network                                1.008 places [0.992, 1.023] places+repeats [0.961, 1.063] p 0.3326 / 0.8068 better in 12 of 30
+   T3 NOT MET 
+   K2/K1 linear                                                1.003 places [0.988, 1.018] places+repeats [0.978, 1.030] p 0.6666 / 0.8118 better in 12 of 30
+   K2/K1 network                                               0.996 places [0.984, 1.007] places+repeats [0.949, 1.035] p 0.4536 / 0.9134 better in 14 of 30
+T4 readout-aware / always K=1                                  1.000 places [1.000, 1.000] places+repeats [1.000, 1.000] p 2.0000 / 2.0000 better in 0 of 30
+T2 linear alone                                                0.968 places [0.955, 0.983] places+repeats [0.940, 1.000] p 0.0001 / 0.0460 better in 23 of 30
+T2 network alone                                               0.998 places [0.984, 1.011] places+repeats [0.970, 1.025] p 0.7576 / 0.8980 better in 16 of 30
+T2 with plain K=1 gates                                        0.977 places [0.966, 0.989] places+repeats [0.959, 0.996] p 0.0001 / 0.0200 better in 21 of 30
+linear 1 / 6                                                   0.972 places [0.948, 0.998] places+repeats [0.936, 1.009] p 0.0366 / 0.1406 better in 20 of 30
+linear 1b / 6                                                  0.968 places [0.955, 0.983] places+repeats [0.940, 1.000] p 0.0001 / 0.0460 better in 23 of 30
+linear 2 / 6                                                   0.975 places [0.957, 0.994] places+repeats [0.941, 1.010] p 0.0058 / 0.1610 better in 21 of 30
+linear 3 / 6                                                   0.974 places [0.956, 0.993] places+repeats [0.938, 1.012] p 0.0050 / 0.1756 better in 18 of 30
+linear 3c / 6                                                  0.990 places [0.970, 1.009] places+repeats [0.958, 1.023] p 0.2874 / 0.5476 better in 17 of 30
+linear 6c / 6                                                  0.967 places [0.952, 0.981] places+repeats [0.933, 1.002] p 0.0001 / 0.0690 better in 25 of 30
+linear mix / 6                                                 0.982 places [0.964, 0.999] places+repeats [0.949, 1.019] p 0.0362 / 0.3098 better in 18 of 30
+linear none / 6                                                0.993 places [0.968, 1.018] places+repeats [0.950, 1.036] p 0.5800 / 0.7450 better in 17 of 30
+linear plain / 6                                               1.001 places [0.969, 1.035] places+repeats [0.961, 1.048] p 0.9320 / 0.9440 better in 14 of 30
+linear prod / 6                                                0.962 places [0.945, 0.979] places+repeats [0.931, 0.994] p 0.0001 / 0.0250 better in 25 of 30
+linear tanh / 6                                                1.014 places [0.986, 1.041] places+repeats [0.968, 1.068] p 0.3396 / 0.5802 better in 13 of 30
+linear 2 / 1b                                                  1.007 places [0.992, 1.021] places+repeats [0.978, 1.038] p 0.3282 / 0.6428 better in 10 of 30
+linear 2 / 3                                                   1.001 places [0.988, 1.015] places+repeats [0.972, 1.033] p 0.8676 / 0.9484 better in 16 of 30
+linear 2 / mix                                                 0.994 places [0.979, 1.010] places+repeats [0.955, 1.030] p 0.4228 / 0.7476 better in 20 of 30
+linear 2 / prod                                                1.014 places [1.005, 1.023] places+repeats [0.988, 1.041] p 0.0046 / 0.2764 better in 9 of 30
+linear 2 / tanh                                                0.962 places [0.940, 0.985] places+repeats [0.923, 1.002] p 0.0016 / 0.0592 better in 18 of 30
+linear 2 / none                                                0.983 places [0.944, 1.022] places+repeats [0.934, 1.033] p 0.3866 / 0.4918 better in 18 of 30
+linear 2 / plain                                               0.974 places [0.949, 1.001] places+repeats [0.939, 1.010] p 0.0532 / 0.1558 better in 20 of 30
+linear 1 / plain                                               0.971 places [0.945, 0.999] places+repeats [0.937, 1.005] p 0.0406 / 0.0940 better in 22 of 30
+linear 1 / none                                                0.979 places [0.937, 1.025] places+repeats [0.928, 1.034] p 0.3704 / 0.4594 better in 21 of 30
+linear 1 / prod                                                1.011 places [0.995, 1.029] places+repeats [0.985, 1.038] p 0.2032 / 0.4080 better in 16 of 30
+linear 1 / tanh                                                0.959 places [0.937, 0.984] places+repeats [0.917, 1.001] p 0.0016 / 0.0558 better in 21 of 30
+linear 1 / mix                                                 0.990 places [0.973, 1.009] places+repeats [0.961, 1.021] p 0.3006 / 0.5356 better in 20 of 30
+linear 3c / 3                                                  1.016 places [1.005, 1.025] places+repeats [0.982, 1.051] p 0.0056 / 0.3450 better in 7 of 30
+linear 2 / 6c                                                  1.009 places [0.996, 1.022] places+repeats [0.983, 1.036] p 0.1670 / 0.5066 better in 13 of 30
+linear 1 / 6c                                                  1.006 places [0.990, 1.023] places+repeats [0.979, 1.034] p 0.5138 / 0.7028 better in 15 of 30
+network 1 / 6                                                  0.982 places [0.974, 0.990] places+repeats [0.954, 1.016] p 0.0001 / 0.2500 better in 23 of 30
+network 1b / 6                                                 0.998 places [0.984, 1.011] places+repeats [0.970, 1.025] p 0.7576 / 0.8980 better in 16 of 30
+network 2 / 6                                                  0.978 places [0.964, 0.990] places+repeats [0.950, 1.005] p 0.0004 / 0.1104 better in 22 of 30
+network 3 / 6                                                  0.971 places [0.962, 0.980] places+repeats [0.945, 0.996] p 0.0001 / 0.0286 better in 27 of 30
+network 3c / 6                                                 0.992 places [0.984, 0.999] places+repeats [0.970, 1.012] p 0.0360 / 0.4552 better in 21 of 30
+network 6c / 6                                                 0.996 places [0.986, 1.006] places+repeats [0.966, 1.029] p 0.4524 / 0.8048 better in 17 of 30
+network mix / 6                                                0.996 places [0.986, 1.005] places+repeats [0.968, 1.025] p 0.3998 / 0.7638 better in 16 of 30
+network none / 6                                               0.962 places [0.947, 0.977] places+repeats [0.935, 0.990] p 0.0001 / 0.0112 better in 24 of 30
+network plain / 6                                              1.062 places [1.036, 1.089] places+repeats [1.027, 1.101] p 0.0001 / 0.0006 better in 6 of 30
+network prod / 6                                               0.979 places [0.966, 0.991] places+repeats [0.950, 1.008] p 0.0008 / 0.1506 better in 21 of 30
+network tanh / 6                                               0.990 places [0.978, 1.002] places+repeats [0.961, 1.021] p 0.0984 / 0.5264 better in 18 of 30
+network 2 / 1b                                                 0.980 places [0.958, 1.002] places+repeats [0.946, 1.016] p 0.0742 / 0.2552 better in 18 of 30
+network 2 / 3                                                  1.007 places [0.991, 1.021] places+repeats [0.976, 1.038] p 0.3598 / 0.6542 better in 12 of 30
+network 2 / mix                                                0.982 places [0.965, 0.999] places+repeats [0.945, 1.019] p 0.0434 / 0.3406 better in 23 of 30
+network 2 / prod                                               0.999 places [0.986, 1.014] places+repeats [0.966, 1.030] p 0.8486 / 0.9596 better in 20 of 30
+network 2 / tanh                                               0.987 places [0.977, 0.997] places+repeats [0.958, 1.016] p 0.0128 / 0.3862 better in 22 of 30
+network 2 / none                                               1.016 places [1.000, 1.032] places+repeats [0.980, 1.050] p 0.0448 / 0.3564 better in 9 of 30
+network 2 / plain                                              0.920 places [0.898, 0.944] places+repeats [0.890, 0.953] p 0.0001 / 0.0000 better in 25 of 30
+network 1 / plain                                              0.924 places [0.902, 0.948] places+repeats [0.884, 0.972] p 0.0001 / 0.0044 better in 27 of 30
+network 1 / none                                               1.020 places [1.008, 1.033] places+repeats [0.987, 1.059] p 0.0008 / 0.2464 better in 7 of 30
+network 1 / prod                                               1.003 places [0.992, 1.016] places+repeats [0.964, 1.056] p 0.5890 / 0.9450 better in 12 of 30
+network 1 / tanh                                               0.991 places [0.983, 1.001] places+repeats [0.960, 1.029] p 0.0672 / 0.5838 better in 22 of 30
+network 1 / mix                                                0.986 places [0.976, 0.996] places+repeats [0.952, 1.024] p 0.0090 / 0.4346 better in 22 of 30
+network 3c / 3                                                 1.021 places [1.013, 1.029] places+repeats [0.997, 1.048] p 0.0001 / 0.0866 better in 4 of 30
+network 2 / 6c                                                 0.981 places [0.972, 0.992] places+repeats [0.949, 1.015] p 0.0006 / 0.2786 better in 24 of 30
+network 1 / 6c                                                 0.986 places [0.976, 0.995] places+repeats [0.947, 1.027] p 0.0050 / 0.4800 better in 22 of 30
+n=(400,) T1                                                    0.970 places [0.950, 0.991] places+repeats [0.919, 1.022] p 0.0074 / 0.2674 better in 22 of 30
+n=(400,) T2                                                    0.977 places [0.960, 0.995] places+repeats [0.947, 1.009] p 0.0122 / 0.1516 better in 21 of 30
+n=(400,) T3                                                    1.019 places [1.000, 1.037] places+repeats [0.936, 1.127] p 0.0444 / 0.7424 better in 10 of 30
+n=(1600,) T1                                                   0.985 places [0.974, 0.995] places+repeats [0.961, 1.009] p 0.0038 / 0.2168 better in 20 of 30
+n=(1600,) T2                                                   0.989 places [0.979, 1.000] places+repeats [0.969, 1.010] p 0.0514 / 0.3060 better in 22 of 30
+n=(1600,) T3                                                   0.997 places [0.975, 1.020] places+repeats [0.959, 1.036] p 0.7474 / 0.8610 better in 18 of 30
+kind                 1     1b      2      3     3c      6     6c    mix   none  plain   prod   tanh
+where    net                                                                                       
+familiar linear  0.638  0.633  0.638  0.644  0.637  0.625  0.640  0.639  0.604    NaN  0.638  0.643
+         plain     NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN  0.644    NaN    NaN
+         tcn     0.660  0.656  0.662  0.667  0.661  0.656  0.660  0.661  0.663    NaN  0.664  0.666
+unseen   linear  0.556  0.559  0.557  0.554  0.549  0.545  0.556  0.550  0.539    NaN  0.558  0.542
+         plain     NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN  0.555    NaN    NaN
+         tcn     0.573  0.568  0.578  0.581  0.573  0.566  0.570  0.570  0.584    NaN  0.576  0.574
+kind                 1     1b      2      3     3c    6     6c    mix   none  plain   prod   tanh
+where    net                                                                                     
+familiar linear  0.969  0.974  0.967  0.949  0.969  1.0  0.961  0.969  1.022    NaN  0.961  0.958
+         plain     NaN    NaN    NaN    NaN    NaN  NaN    NaN    NaN    NaN    NaN    NaN    NaN
+         tcn     0.985  1.002  0.974  0.966  0.989  1.0  0.987  0.989  0.971    NaN  0.973  0.973
+unseen   linear  0.972  0.968  0.975  0.974  0.990  1.0  0.967  0.982  0.993    NaN  0.962  1.014
+         plain     NaN    NaN    NaN    NaN    NaN  NaN    NaN    NaN    NaN    NaN    NaN    NaN
+         tcn     0.982  0.998  0.978  0.971  0.992  1.0  0.996  0.996  0.962    NaN  0.979  0.990

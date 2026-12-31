@@ -1,0 +1,7 @@
+Wed Dec 30 20:34:38 UTC 2026
+exp1.py: the class did not know the equal-size gate 1b (two lines copied from the second field test's exp1.py). Found when the first 1b model of the river set was to be trained; the unseen rivers were closed. No other gate is affected.
+7e3114af8715e34463ebfed542117075a69cb9b494a2234634f7f21992c0dabb  exp1.py
+f826a994aa627159fd6d58350d90cf003dddaf572e963f552d67e3557230da43  train_river.py
+0fcf27fa07ef3795fb05dfa4c66d0e03131fcabd30e582e8c8fa1f5abc356d7f  score6.py
+6c3d8e3b32516e889aef17258ffeebe695e714cd345288dd88deb3518c9d7fd4  river_jobs.json
+c7bb08a3b4c5f223cfa545b396e35180e0c95038fac5b97f3a68d936de1aa68a  PICKS.json

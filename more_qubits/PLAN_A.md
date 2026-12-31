@@ -1,0 +1,17 @@
+# Part 2, experiment 6A: open chains, a second circuit design, 8 and 12 qubits
+Written 2026-12-30 before any model below was trained. Added after a mock review.
+**Post hoc**: every field dataset used here was already open and the main results were known. No earlier verdict changes. Everything run is reported.
+
+Circuits. "ring" = the paper's gate. "chain" (c) = the CNOT that closes each ring is left out (differs only for blocks of 3 or more). "second design" (z) = encoding RY, then CZ between all pairs of a block, then the trainable RZ and RY; for blocks of one it is the paper's K=1 gate. All have the same number of weights.
+
+1. **Simulated targets, 6 qubits.** Same targets, seeds, training as experiment 1 (30 repeats, 400 and 1,600 rows, two families, orders 1 to 3, nine main shifts, three learning rates, 2,000 steps). New: 3c, 6c, 2z, 3z, 6z. Compared: matched range against full range within one design; also chain against ring at the same range.
+2. **Simulated targets, 8 qubits.** Orders 1 and 2 (pairs (0,1), (4,5)); ranges 1, 2, 4, 8, ring. 30 repeats, as above, seed base 20261230.
+3. **Simulated targets, 12 qubits.** Orders 1, 2 (pairs (0,1), (6,7)) and 3 (triples (0,1,2), (6,7,8)); ranges 1, 2, 3, 6, 12, ring. To keep the cost bearable: 10 repeats, 100 rows a step, 1,000 steps, 2,000 test points, the same for every range.
+   For 2 and 3: number of conditions (order x family x size x nine shifts) in which matched / full has its 95% interval (repeats resampled) below 1, and in which its mean is below 1; median ratio; votes of the ridge rule.
+4. **Field data, 6 qubits.** Water use, carbon uptake, fertilizer, barley: ranges 6c, 3c, 6z, 3z, 2z, trained and scored exactly as before (20 repeats, 400 and 1,600 rows, both networks). Compared: the range chosen in the paper against full range within each design. Wheat only if its files can be fetched again.
+5. **Field data, 12 qubits.** Water use and carbon uptake. Twelve inputs: the six variables on the day itself and their mean over the seven days before. One time step, so the temporal network has no past to read and acts as a small residual network; linear layer as well. Ranges 1, 2, 3, 6, 12, ring. 20 repeats, 400 and 1,600 rows, 1,000 steps, three learning rates. The ridge rule (orders 1 to 3, grouped folds) is run on the twelve inputs first; order of the inputs as in the paper: the ordering that puts most pair variance inside blocks of 2 and 3. Main reading: chosen range / K=12 and always K=1 / K=12.
+Intervals: places (or levels) resampled as in the paper, and places and repeats resampled together, both given.
+
+**Change of 30 December, 20:35 UTC, before any 12-qubit model was trained, for reasons of computing time only:** part 5 (12-qubit field data) uses 1,600 rows only and the ranges 1, 2 and 12, plus the range the ridge rule names if that is 3. Order of running: 8 qubits, 12 qubits, field variants, six-qubit variants.
+
+**Second change of 30 December, 21:15 UTC, before any of these models was trained (except three open-chain models of carbon uptake for the processor job), for computing time only:** runs that enter none of the comparisons named above are left out. Part 1: order 1 with 6c, 6z; order 2 with 2z, 6c, 6z; order 3 with 3c, 6c, 3z, 6z. Part 4: water use and fertilizer (chosen range 1) with 6c, 6z; carbon uptake (2) with 6c, 2z, 6z; barley (3) with 3c, 6c, 3z, 6z at 1,600 rows only.

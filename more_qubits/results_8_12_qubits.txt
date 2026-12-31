@@ -1,0 +1,41 @@
+qubits 8 repeats 30 conditions 72 interval below 1: 72 mean below 1: 72 clearly above 1: 0 median ratio 0.284 range 0.13-0.57
+against K=1: 36 of 36
+best range = order in 49 of 72
+n   400    1600
+k              
+1  0.230  0.232
+2  0.326  0.414
+Empty DataFrame
+Columns: [f, k, n, s, r, hi, lo, best, r1, hi1]
+Index: []
+kind      1      2      4      8
+k                               
+1     0.067  0.081  0.202  0.322
+2     1.311  0.087  0.097  0.235
+best   1   2   4
+k               
+1     26  10   0
+2      0  23  13
+['fam', 'k', 'n', 'kind', 'trial', 'steps', 'rep', 'shift', 'level', 'err', 'val', 'train', 'at', 's', 'le']
+qubits 12 repeats 10 conditions 108 interval below 1: 106 mean below 1: 108 clearly above 1: 0 median ratio 0.199 range 0.04-0.92
+against K=1: 71 of 72
+best range = order in 76 of 108
+n   400    1600
+k              
+1  0.281  0.152
+2  0.207  0.138
+3  0.423  0.203
+        f  k    n           s      r     hi     lo best     r1    hi1
+94  rough  3  400    mean 1.5  0.704  1.085  0.451    6  0.639  0.992
+96  rough  3  400  spread 0.5  0.922  1.354  0.641    6  0.762  1.142
+kind      1     12      2      3      6
+k                                      
+1     0.088  0.435  0.130  0.221  0.345
+2     1.291  0.751  0.122  0.127  0.142
+3     1.382  0.874  1.363  0.203  0.221
+best   1   2   3   6
+k                   
+1     35   1   0   0
+2      0  20  10   6
+3      0   0  21  15
+['fam', 'k', 'n', 'kind', 'trial', 'steps', 'rep', 'shift', 'level', 'err', 'val', 'train', 'at', 's', 'le']

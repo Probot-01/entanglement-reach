@@ -1,0 +1,11 @@
+252
+ring matched/full                conditions 108 below1 104 mean<1 108 above1 0 median 0.523 range 0.13-0.90 {1: 0.249, 2: 0.656, 3: 0.618}
+chain matched/full               conditions 108 below1 107 mean<1 108 above1 0 median 0.459 range 0.10-0.95 {1: 0.36, 2: 0.602, 3: 0.395}
+second matched/full              conditions 108 below1 88 mean<1 95 above1 11 median 0.284 range 0.04-1.98 {1: 0.917, 2: 0.167, 3: 0.241}
+full chain/ring                  conditions 108 below1 32 mean<1 54 above1 29 median 0.998 range 0.52-2.59 {1: 0.741, 2: 0.998, 3: 1.205}
+K3 chain/ring                    conditions 36 below1 18 mean<1 36 above1 0 median 0.885 range 0.68-1.00 {3: 0.885}
+second/ring matched              conditions 72 below1 24 mean<1 48 above1 6 median 0.930 range 0.72-1.26 {2: 0.957, 3: 0.903}
+full second/ring                 conditions 108 below1 36 mean<1 36 above1 72 median 1.889 range 0.21-14.64 {1: 0.293, 2: 3.584, 3: 2.031}
+second design: above 1 [(('copy', 1, 400, 'spread 0.5'), np.float64(1.22)), (('copy', 1, 400, 'spread 2.0'), np.float64(1.42)), (('copy', 1, 1600, 'corr 0.3'), np.float64(1.37)), (('copy', 1, 1600, 'corr 0.6'), np.float64(1.41)), (('copy', 1, 1600, 'mean 0.5'), np.float64(1.32)), (('copy', 1, 1600, 'mean 1.0'), np.float64(1.38)), (('copy', 1, 1600, 'mean 1.5'), np.float64(1.63)), (('copy', 1, 1600, 'none 0.0'), np.float64(1.37)), (('copy', 1, 1600, 'spread 0.5'), np.float64(1.94)), (('copy', 1, 1600, 'spread 1.5'), np.float64(1.56)), (('copy', 1, 1600, 'spread 2.0'), np.float64(1.98))]
+not below, not above [(('copy', 1, 400, 'corr 0.3'), np.float64(0.92)), (('copy', 1, 400, 'corr 0.6'), np.float64(0.92)), (('copy', 1, 400, 'mean 0.5'), np.float64(0.92)), (('copy', 1, 400, 'mean 1.0'), np.float64(0.94)), (('copy', 1, 400, 'mean 1.5'), np.float64(1.02)), (('copy', 1, 400, 'none 0.0'), np.float64(0.92)), (('copy', 1, 400, 'spread 1.5'), np.float64(1.11)), (('rough', 1, 1600, 'mean 1.5'), np.float64(0.92)), (('rough', 1, 1600, 'spread 2.0'), np.float64(0.89))]
+chain exception [(('copy', 1, 1600, 'spread 2.0'), np.float64(0.95))]

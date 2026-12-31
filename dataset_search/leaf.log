@@ -1,0 +1,15 @@
+{'K': 1, 'votes_K1_K2_K3': [14, 6, 0], 'signal': 0.4040825759910264, 'passes': True, 'qubit_order': ['VPD', 'Tleaf', 'CO2S', 'Photo', 'PARin', 'Wregion2'], 'random_folds_votes': [0, 0, 20], 'cv': [0.5380060090033576, 0.5440789849982509, 0.5441301593662419], 'cv_random': [0.41403376688963683, 0.27960717487228787, 0.2392270656406889]}
+
+real	0m1.145s
+user	0m2.834s
+sys	0m0.222s
+leaf linear 1600 votes [11, 6, 3] left / after order 1,2,3 (share of variance) [0.5699 0.5602 0.5285 0.5249]
+
+real	0m17.359s
+user	0m52.072s
+sys	0m1.186s
+leaf tcn 1600 votes [13, 5, 2] left / after order 1,2,3 (share of variance) [0.5638 0.53   0.5232 0.5216]
+
+real	1m5.123s
+user	3m39.250s
+sys	0m1.020s

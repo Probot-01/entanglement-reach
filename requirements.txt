@@ -13,3 +13,4 @@ pcse
 networkx
 pyreadr
 matplotlib
+rdata

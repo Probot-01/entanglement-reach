@@ -19,6 +19,7 @@ The companion paper, *Attributing transfer gains in hybrid quantum-classical mod
 | `ridge_comparison` | Ridge regression against the circuits on unseen groups |
 | `entanglement_and_gate_size` | Amount of entanglement, gate size, Fourier test (post hoc) |
 | `folds_and_noise` | Grouped against random folds, compiled cost, simulated gate errors (post hoc) |
+| `figures` | One script per figure of the paper, drawn from the stored results |
 | `processor_run` | Trained gates with 6, 8 and 12 qubits on `ibm_kingston`: plan, code, input, measured values |
 | `three_input_search` | Search for a dataset that needs three inputs together |
 | `proofs` | Proofs and numerical checks |

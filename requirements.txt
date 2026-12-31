@@ -12,3 +12,4 @@ joblib
 pcse
 networkx
 pyreadr
+matplotlib

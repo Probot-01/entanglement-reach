@@ -3,3 +3,5 @@ __pycache__/
 *.so
 *.pt
 *.pkl
+!processor_run/**/*.pkl
+!processor_run/*.pkl

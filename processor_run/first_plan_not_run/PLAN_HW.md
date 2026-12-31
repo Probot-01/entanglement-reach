@@ -1,0 +1,6 @@
+# Trained gates on a real processor. Written 2026-12-30, before any run on a processor.
+What: the trained carbon-uptake gates (temporal network, 1,600 rows, repeats 0 and 1, trial with the best validation error) for K=1, K=2, the open chain of six (6c) and the closed ring K=6. One day drawn at random from each of 96 of the 125 unseen places (fixed seed), with its 8 dates: 768 inputs per gate and repeat.
+How: 12 copies side by side on disjoint lines of six qubits with an idle qubit between them, lines with the lowest calibrated error, optimisation level 3, 1,000 shots, circuits of the four gates in random order in one job, no error mitigation. 512 circuits; estimated processor time is reported before sending and must stay under 7 minutes (hard limit in the job).
+Reported: root mean square error and slope of the expectation values against the exact simulation per gate; change in the prediction and in its squared error; two-qubit gates and depth.
+Expected from the calibration-based simulation: error of expectation values smallest for K=1 and K=2, then 6c, then the ring. This is a check of the gates, not a new test of which range predicts best: 96 days and two repeats are too few for that, and it will not be used that way.
+One run. If it fails for technical reasons it is repeated and both are reported.

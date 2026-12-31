@@ -1,0 +1,23 @@
+ 6 qubits K=1   no errors         rms error of <Z> 0.0263, from shots alone 0.0261 0s
+ 6 qubits K=2   no errors         rms error of <Z> 0.0188, from shots alone 0.0224 0s
+ 6 qubits K=6c  no errors         rms error of <Z> 0.0309, from shots alone 0.0299 0s
+ 6 qubits K=6   no errors         rms error of <Z> 0.0362, from shots alone 0.0309 0s
+ 8 qubits K=1   no errors         rms error of <Z> 0.0245, from shots alone 0.0258 0s
+ 8 qubits K=2   no errors         rms error of <Z> 0.0255, from shots alone 0.0275 0s
+ 8 qubits K=4   no errors         rms error of <Z> 0.0242, from shots alone 0.0290 0s
+ 8 qubits K=8   no errors         rms error of <Z> 0.0264, from shots alone 0.0310 2s
+12 qubits K=12  no errors         rms error of <Z> 0.0379, from shots alone 0.0316 0s
+12 qubits K=1   no errors         rms error of <Z> 0.0219, from shots alone 0.0218 0s
+12 qubits K=2   no errors         rms error of <Z> 0.0253, from shots alone 0.0240 0s
+ 6 qubits K=1   calibrated errors rms error of <Z> 0.0594, from shots alone 0.0584 1s
+ 6 qubits K=2   calibrated errors rms error of <Z> 0.0520, from shots alone 0.0502 2s
+ 6 qubits K=6c  calibrated errors rms error of <Z> 0.0703, from shots alone 0.0668 3s
+ 8 qubits K=1   calibrated errors rms error of <Z> 0.0557, from shots alone 0.0577 1s
+ 6 qubits K=6   calibrated errors rms error of <Z> 0.0699, from shots alone 0.0692 6s
+ 8 qubits K=2   calibrated errors rms error of <Z> 0.0757, from shots alone 0.0616 2s
+12 qubits K=1   calibrated errors rms error of <Z> 0.0631, from shots alone 0.0487 1s
+ 8 qubits K=4   calibrated errors rms error of <Z> 0.0874, from shots alone 0.0649 8s
+12 qubits K=2   calibrated errors rms error of <Z> 0.0631, from shots alone 0.0536 2s
+12 qubits K=12  calibrated errors rms error of <Z> 0.0629, from shots alone 0.0706 5s
+ 8 qubits K=8   calibrated errors rms error of <Z> 0.1173, from shots alone 0.0694 70s
+DONE
